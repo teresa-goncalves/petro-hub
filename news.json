@@ -1,5 +1,41 @@
 [
  {
+  "title": "Companhias aéreas vendem seus próprios jatos para sobreviver ao choque de combustível",
+  "link": "https://oilprice.com/Energy/Energy-General/Airlines-Sell-Their-Own-Jets-to-Survive-the-Fuel-Shock.html",
+  "date": "Sun, 29 Nov 2026 17:00:00 -0600",
+  "desc": "Oil prices have pulled back considerably from recent highs, with U.S. restraint from escalating military action in the Middle East after the midterm elections e",
+  "src": "OilPrice",
+  "reg": "INT",
+  "translated": true
+ },
+ {
+  "title": "A recuperação de GNL do Catar fica aquém à medida que aumenta a demanda de gás no inverno",
+  "link": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html",
+  "date": "Sun, 29 Nov 2026 16:00:00 -0600",
+  "desc": "Flows of liquefied natural gas out of the Persian Gulf remain severely crimped, and this is hitting gas importers in Asia and Europe hard. There will, however, ",
+  "src": "OilPrice",
+  "reg": "INT",
+  "translated": true
+ },
+ {
+  "title": "Boom do petróleo nas Malvinas reacende tensões entre Grã-Bretanha e Argentina",
+  "link": "https://oilprice.com/Energy/Energy-General/Falklands-Oil-Boom-Reignites-Tensions-Between-Britain-and-Argentina.html",
+  "date": "Sun, 29 Nov 2026 14:00:00 -0600",
+  "desc": "The United Kingdom and Argentina have reignited a long-standing dispute over the Falkland Islands following the announcement of an Israeli-U.K. venture to condu",
+  "src": "OilPrice",
+  "reg": "INT",
+  "translated": true
+ },
+ {
+  "title": "Depois de fracassar nos carros, o hidrogênio ganha uma segunda chance nas fazendas alemãs",
+  "link": "https://oilprice.com/Energy/Energy-General/After-Flopping-in-Cars-Hydrogen-Gets-a-Second-Shot-on-German-Farms.html",
+  "date": "Sun, 29 Nov 2026 12:00:00 -0600",
+  "desc": "Agriculture is a massive contributor to global warming on a global scale. About one-third of total anthropogenic greenhouse gas emissions come from agrifood sys",
+  "src": "OilPrice",
+  "reg": "INT",
+  "translated": true
+ },
+ {
   "title": "Petronas faz primeira entrega de bio-GNL da Malásia ao Japão",
   "link": "https://www.rigzone.com/news/petronas_makes_first_delivery_of_biolng_from_malaysia_to_japan-29-nov-2026-185186-article/?rss=true",
   "date": "Sun, 29 Nov 2026 11:00:00 GMT",
@@ -17959,42 +17995,6 @@
   "link": "https://oilprice.com/Energy/Natural-Gas/Hormuz-Supply-Crisis-to-Change-LNG-Market-Forever.html",
   "date": "Wed, 23 Sep 2026 14:00:00 -0500",
   "desc": "The Strait of Hormuz crisis has turned roughly 20% of global LNG supply into something buyers now have to treat as interruptible. Nearly seven months after traf",
-  "src": "OilPrice",
-  "reg": "INT",
-  "translated": true
- },
- {
-  "title": "MORKEN LEVA PARA A ROGe NOVOS EQUIPAMENTOS PARA SOLUCIONAR DIVERSAS ANOMALIAS EM TUBULAÇÕES",
-  "link": "https://petronoticias.com.br/morken-leva-para-a-roge-novos-equipamentos-para-solucionar-diversas-anomalias-em-tubulacoes/",
-  "date": "Wed, 23 Sep 2026 18:00:54 +0000",
-  "desc": "A Morken Brasil está apresentando durante a Rio Oil &#38; Gas 2026, a ROG.e 2026, uma nova geração de tecnologia para inspeção interna de tubulações capaz de id",
-  "src": "Petronotícias",
-  "reg": "BR",
-  "translated": false
- },
- {
-  "title": "Engenheiros criam usina flutuante de 136 metros que une turbina eólica, painéis solares e energia das ondas para concentrar até 19,2 MW em uma única estrutura no mar",
-  "link": "https://clickpetroleoegas.com.br/engenheiros-criam-usina-flutuante-de-136-metros-que-une-turbina-eolica-paineis-solares-e-energia-das-ondas-para-concentrar-ate-192-mw-em-uma-unica-estrutura-no-mar-vml97/",
-  "date": "Wed, 23 Sep 2026 17:44:11 +0000",
-  "desc": "Plataforma norueguesa combina eólica, solar e ondas em uma estrutura de 136 metros e mira até 19,2 MW de potência instalada no mar. Segundo o SINTEF, pesquisado",
-  "src": "ClickPetróleoeGás",
-  "reg": "BR",
-  "translated": false
- },
- {
-  "title": "ANP aplicou R$ 200 milhões em multas por alta abusiva de combustíveis",
-  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/anp-aplicou-r-200-milhoes-em-multas-por-alta-abusiva-de-combustiveis",
-  "date": "Wed, 23 Sep 2026 14:35:00 -0300",
-  "desc": "A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) aplicou mais de R$ 200 milhões em multas a distribuidoras de combustíveis por aumento abusiv",
-  "src": "Agência Brasil",
-  "reg": "BR",
-  "translated": false
- },
- {
-  "title": "Imperial Oil torna-se a primeira grande empresa de energia de Alberta a se opor ao separatismo",
-  "link": "https://oilprice.com/Latest-Energy-News/World-News/Imperial-Oil-Becomes-First-Major-Alberta-Energy-Company-to-Oppose-Separatism.html",
-  "date": "Wed, 23 Sep 2026 12:30:00 -0500",
-  "desc": "Imperial Oil chief executive John Whelan has stated his opposition to Alberta separatism, making this the first major energy company in the province to take a p",
   "src": "OilPrice",
   "reg": "INT",
   "translated": true
