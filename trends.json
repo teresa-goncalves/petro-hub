@@ -1,52 +1,60 @@
 {
- "updated": "2026-11-29T18:19:58.620Z",
+ "updated": "2026-11-30T22:56:07.081Z",
  "items": [
   {
-   "title": "Resato detinha 35% do mercado europeu de abastecimento de hidrogênio. Agora suas estações enfrentam risco de fechamento.",
-   "link": "https://cleantechnica.com/2026/11/29/resato-hydrogen-refuelling-stations-closure-risk/",
-   "date": "Sun, 29 Nov 2026 14:58:06 +0000",
-   "desc": "Resato Hydrogen Technology was one of Europe's largest hydrogen refuelling equipment suppliers. According to ITM Power's November 27 announcement, it held about",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "Carros a gasolina são uma merda. As pessoas simplesmente não percebem isso ainda.",
-   "link": "https://cleantechnica.com/2026/11/28/gas-cars-suck-people-just-dont-realize-it-yet/",
-   "date": "Sun, 29 Nov 2026 04:50:09 +0000",
-   "desc": "Professor Ray Willis, Raphael Wellmann, and Peter Newman had a very interesting article a few days ago on EV adoption trends in different countries and how full",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "Análise inicial: o Fanttik Cruise V11 APEX consegue manter um EV e um RV limpos na estrada?",
-   "link": "https://cleantechnica.com/2026/11/28/first-look-can-the-fanttik-cruise-v11-apex-keep-an-ev-and-rv-clean-on-the-road/",
-   "date": "Sat, 28 Nov 2026 16:00:35 +0000",
-   "desc": "Anyone who spends a lot of time road-tripping, camping, or traveling with pets knows how fast dirt, sand, and crumbs take over a vehicle cabin, a tent, or the i",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "Alternativa de pesquisa do Google Kagi lança rival do Gmail",
-   "link": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/",
-   "date": "Wed, 25 Nov 2026 20:57:09 +0000",
-   "desc": "The pitch is an unusual combination of privacy promises and AI features.",
+   "title": "O Steam Next Fest de fevereiro foi cancelado porque a Valve é inundada por resíduos de IA",
+   "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+   "date": "Mon, 30 Nov 2026 22:19:21 +0000",
+   "desc": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
    "src": "Ars Technica",
    "translated": true
   },
   {
-   "title": "A FCC autorizou a SpaceX a implantar 1 milhão de satélites",
-   "link": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
-   "date": "Wed, 25 Nov 2026 18:22:38 +0000",
-   "desc": "This constellation would increase the number of satellites in orbit by roughly 50-fold.",
+   "title": "Apple lança seus primeiros produtos (RED) em três anos",
+   "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+   "date": "Mon, 30 Nov 2026 21:27:12 +0000",
+   "desc": "(RED) Apple products return for World AIDS day.",
    "src": "Ars Technica",
    "translated": true
   },
   {
-   "title": "Etsy esclarece os termos de IA após reação do vendedor",
-   "link": "https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/",
-   "date": "Wed, 25 Nov 2026 17:12:57 +0000",
-   "desc": "One veteran illustrator dismisses revisions as \"sugar coating.\"",
+   "title": "Amazon dá outra chance ao software de produtividade, desta vez com agentes de IA",
+   "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+   "date": "Mon, 30 Nov 2026 20:13:36 +0000",
+   "desc": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
    "src": "Ars Technica",
+   "translated": true
+  },
+  {
+   "title": "Amazon e Walmart podem economizar US$ 335 milhões trocando empilhadeiras a hidrogênio por baterias",
+   "link": "https://cleantechnica.com/2026/11/30/amazon-and-walmart-could-save-335-million-switching-hydrogen-forklifts-to-batteries/",
+   "date": "Mon, 30 Nov 2026 18:02:50 +0000",
+   "desc": "Amazon and Walmart could save approximately $335 million by replacing aging hydrogen forklift power systems with lithium iron phosphate batteries instead of buy",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "RE-Alliance – O Poder dos Amigos",
+   "link": "https://cleantechnica.com/2026/11/30/re-alliance-the-power-of-friends/",
+   "date": "Mon, 30 Nov 2026 17:26:41 +0000",
+   "desc": "RE-Alliance was set up to listen to the voices of the landowners hosting renewable energy projects and to advocate for fairness. Many of the communities hosting",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "Exclusivo: ORBITInsure e Sector88 estão construindo uma caixa preta para seguro espacial",
+   "link": "https://payloadspace.com/exclusive-orbitinsure-and-sector88-are-building-a-black-box-for-space-insurance/",
+   "date": "Mon, 30 Nov 2026 13:59:00 +0000",
+   "desc": "ORBITInsure and sovereign AI platform Sector88 are building a black box for space insurance—an independent record of when a satellite or ground station goes dow",
+   "src": "Payload",
+   "translated": true
+  },
+  {
+   "title": "Geely da China construirá veículos elétricos na fábrica da Ford na Espanha",
+   "link": "https://cleantechnica.com/2026/11/29/chinas-geely-to-build-electric-vehicles-at-ford-factory-in-spain/",
+   "date": "Mon, 30 Nov 2026 00:03:05 +0000",
+   "desc": "The European Union has not made it particularly compelling for Chinese companies to import pure electric vehicles and sell them there. The EU slapped big tariff",
+   "src": "CleanTechnica",
    "translated": true
   },
   {
@@ -62,14 +70,6 @@
    "link": "https://payloadspace.com/quantum-space-goes-public-as-spacs-return/",
    "date": "Tue, 24 Nov 2026 13:55:00 +0000",
    "desc": "Quantum Space is the latest space company to go public this year, closing its merger with SPAC Inflection Point on Monday. The post Quantum Space Goes Public as",
-   "src": "Payload",
-   "translated": true
-  },
-  {
-   "title": "Exclusivo: Verde Technologies testará células solares de perovskita na ISS em 2027",
-   "link": "https://payloadspace.com/exclusive-verde-technologies-will-test-perovskite-solar-cells-on-the-iss-in-2027/",
-   "date": "Mon, 23 Nov 2026 14:00:00 +0000",
-   "desc": "Solar cell manufacturer Verde Technologies signed a contract to send its lightweight, ultra-thin perovskite solar cells to the ISS. The post Exclusive: Verde Te",
    "src": "Payload",
    "translated": true
   }
