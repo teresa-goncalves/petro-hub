@@ -1,14 +1,7 @@
 {
- "updated": "2026-11-29T17:54:35.182Z",
+ "updated": "2026-11-30T22:39:12.188Z",
  "source": "https://ll.thespacedevs.com",
  "items": [
-  {
-   "d": "30",
-   "mo": "NOV",
-   "missao": "Falcon 9 · USSF-380",
-   "sub": "SpaceX · Vandenberg, Califórnia (EUA) · 30/11, 01:22 (Brasília) · carga militar/classificada",
-   "net": "2026-11-30T04:22:05Z"
-  },
   {
    "d": "30",
    "mo": "NOV",
@@ -36,6 +29,13 @@
    "missao": "Falcon 9 · CHORUS",
    "sub": "SpaceX · Cabo Canaveral, Flórida (EUA) · 04/12, 09:55 (Brasília) · observação da Terra",
    "net": "2026-12-04T12:55:00Z"
+  },
+  {
+   "d": "06",
+   "mo": "DEZ",
+   "missao": "Falcon 9 · OneWeb 21",
+   "sub": "SpaceX · Vandenberg, Califórnia (EUA) · 06/12, 12:44 (Brasília) · comunicações",
+   "net": "2026-12-06T15:44:00Z"
   },
   {
    "d": "10",
