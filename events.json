@@ -1,19 +1,9 @@
 {
- "updated": "2026-11-23T21:38:13.264Z",
+ "updated": "2026-11-30T22:51:28.319Z",
  "avisos": [
-  "O site de \"OEEC — Offshore Energy\" respondeu 403 — o link pode ter mudado."
+  "Só restam 5 eventos futuros na agenda — hora de pesquisar e incluir novos."
  ],
  "items": [
-  {
-   "nome": "OEEC — Offshore Energy",
-   "inicio": "2026-11-24",
-   "fim": "2026-11-25",
-   "local": "Amsterdã, Países Baixos (RAI)",
-   "desc": "exposição e conferência de energia offshore.",
-   "url": "https://oeec.biz/",
-   "reg": "INT",
-   "dest": false
-  },
   {
    "nome": "WFES 2027",
    "inicio": "2027-01-12",
