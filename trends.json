@@ -1,76 +1,76 @@
 {
- "updated": "2026-11-30T22:56:07.081Z",
+ "updated": "2026-12-02T07:18:41.476Z",
  "items": [
   {
-   "title": "O Steam Next Fest de fevereiro foi cancelado porque a Valve é inundada por resíduos de IA",
-   "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-   "date": "Mon, 30 Nov 2026 22:19:21 +0000",
-   "desc": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-   "src": "Ars Technica",
-   "translated": true
-  },
-  {
-   "title": "Apple lança seus primeiros produtos (RED) em três anos",
-   "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
-   "date": "Mon, 30 Nov 2026 21:27:12 +0000",
-   "desc": "(RED) Apple products return for World AIDS day.",
-   "src": "Ars Technica",
-   "translated": true
-  },
-  {
-   "title": "Amazon dá outra chance ao software de produtividade, desta vez com agentes de IA",
-   "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-   "date": "Mon, 30 Nov 2026 20:13:36 +0000",
-   "desc": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-   "src": "Ars Technica",
-   "translated": true
-  },
-  {
-   "title": "Amazon e Walmart podem economizar US$ 335 milhões trocando empilhadeiras a hidrogênio por baterias",
-   "link": "https://cleantechnica.com/2026/11/30/amazon-and-walmart-could-save-335-million-switching-hydrogen-forklifts-to-batteries/",
-   "date": "Mon, 30 Nov 2026 18:02:50 +0000",
-   "desc": "Amazon and Walmart could save approximately $335 million by replacing aging hydrogen forklift power systems with lithium iron phosphate batteries instead of buy",
+   "title": "GM joga a carta Bee para impulsionar a nova bateria LMR EV",
+   "link": "https://cleantechnica.com/2026/12/02/gm-lmr-ev-battery-leafcutter-bees-habitat-conservation-environment/",
+   "date": "Wed, 02 Dec 2026 05:17:03 +0000",
+   "desc": "GM pitches leafcutter bees and habitat restoration as part of a marketing plan for its new LMR EV battery, to be introduced in model year 2028. The post GM Play",
    "src": "CleanTechnica",
    "translated": true
   },
   {
-   "title": "RE-Alliance – O Poder dos Amigos",
-   "link": "https://cleantechnica.com/2026/11/30/re-alliance-the-power-of-friends/",
-   "date": "Mon, 30 Nov 2026 17:26:41 +0000",
-   "desc": "RE-Alliance was set up to listen to the voices of the landowners hosting renewable energy projects and to advocate for fairness. Many of the communities hosting",
+   "title": "Tyvak International conclui missão LIDE após demonstrações 5G bem-sucedidas em órbita",
+   "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+   "date": "Wed, 02 Dec 2026 04:08:48 +0000",
+   "desc": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications bet",
+   "src": "SpaceNews",
+   "translated": true
+  },
+  {
+   "title": "Reação do Sierra Club: À medida que a falha BAAJA é aprovada na Câmara, os democratas devem aprovar uma legislação significativa sobre acessibilidade, clima e energia limpa e responsabilizar Trump",
+   "link": "https://cleantechnica.com/2026/12/01/sierra-club-reaction-as-flawed-baaja-passes-the-house-democrats-must-pass-meaningful-affordability-climate-and-clean-energy-legislation-and-hold-trump-accountable/",
+   "date": "Wed, 02 Dec 2026 01:52:52 +0000",
+   "desc": "Washington, DC — Today, the House of Representatives passed the rushed “Bipartisan American Affordability and Jobs Act of 2026.” The bill, negotiated behind clo",
    "src": "CleanTechnica",
    "translated": true
   },
   {
-   "title": "Exclusivo: ORBITInsure e Sector88 estão construindo uma caixa preta para seguro espacial",
-   "link": "https://payloadspace.com/exclusive-orbitinsure-and-sector88-are-building-a-black-box-for-space-insurance/",
-   "date": "Mon, 30 Nov 2026 13:59:00 +0000",
-   "desc": "ORBITInsure and sovereign AI platform Sector88 are building a black box for space insurance—an independent record of when a satellite or ground station goes dow",
+   "title": "Empresa alemã aposta em foguete superpesado após lançamento histórico",
+   "link": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+   "date": "Tue, 01 Dec 2026 21:21:33 +0000",
+   "desc": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
+   "src": "Ars Technica",
+   "translated": true
+  },
+  {
+   "title": "FCC aprova plano de data center SpaceX",
+   "link": "https://payloadspace.com/fcc-oks-spacex-data-center-plan/",
+   "date": "Tue, 01 Dec 2026 18:45:00 +0000",
+   "desc": "Orbital data centers are one step closer to becoming a reality, clearing a major policy hurdle that opens the doors to millions of data centers in space. The po",
    "src": "Payload",
    "translated": true
   },
   {
-   "title": "Geely da China construirá veículos elétricos na fábrica da Ford na Espanha",
-   "link": "https://cleantechnica.com/2026/11/29/chinas-geely-to-build-electric-vehicles-at-ford-factory-in-spain/",
-   "date": "Mon, 30 Nov 2026 00:03:05 +0000",
-   "desc": "The European Union has not made it particularly compelling for Chinese companies to import pure electric vehicles and sell them there. The EU slapped big tariff",
+   "title": "A IA está revolucionando a matemática e a física. O que poderia dar errado?",
+   "link": "https://cleantechnica.com/2026/12/01/ai-is-upending-mathematics-and-physics-what-could-possibly-go-wrong/",
+   "date": "Tue, 01 Dec 2026 18:12:54 +0000",
+   "desc": "This post contains 100 percent real words. No AI generated language is included. According to a report in The Guardian, AI companies are sitting on a “bombshell",
    "src": "CleanTechnica",
    "translated": true
   },
   {
-   "title": "BlackSky adquire empresa de ciência de dados EpochGeo",
-   "link": "https://payloadspace.com/blacksky-acquires-data-science-firm-epochgeo/",
-   "date": "Wed, 25 Nov 2026 13:30:00 +0000",
-   "desc": "BlackSky ($BKSY) announced its acquisition of geospatial data science firm EpochGeo yesterday, which will merge EpochGeo’s AI/ML capabilities with BlackSky’s ex",
+   "title": "Exclusivo: General Galactic lança primeira missão no espaço",
+   "link": "https://payloadspace.com/exclusive-general-galactic-launches-first-in-space-mission/",
+   "date": "Tue, 01 Dec 2026 13:18:01 +0000",
+   "desc": "The Ark mission will test Genesis, the company’s water electrolysis propulsion system, General Galactic CEO Halen Mattison told Payload. The post Exclusive: Gen",
    "src": "Payload",
    "translated": true
   },
   {
-   "title": "O espaço quântico torna-se público com o retorno dos SPACs",
-   "link": "https://payloadspace.com/quantum-space-goes-public-as-spacs-return/",
-   "date": "Tue, 24 Nov 2026 13:55:00 +0000",
-   "desc": "Quantum Space is the latest space company to go public this year, closing its merger with SPAC Inflection Point on Monday. The post Quantum Space Goes Public as",
+   "title": "K2 Space revela missão Vanguard a Marte em 2028",
+   "link": "https://payloadspace.com/k2-space-unveils-vanguard-mission-to-mars-in-2028/",
+   "date": "Tue, 01 Dec 2026 13:15:36 +0000",
+   "desc": "The CA-based satellite builder plans to send a satellite to orbit Mars in 2028. It’s set to be the first in a series of relatively affordable, repeatable deep s",
    "src": "Payload",
+   "translated": true
+  },
+  {
+   "title": "Lockheed Martin Ventures investe no espaço Proteus para avançar na engenharia autônoma habilitada para IA",
+   "link": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
+   "date": "Tue, 01 Dec 2026 11:00:00 +0000",
+   "desc": "LOS ANGELES, Tuesday, Dec 1st, 2026 - Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation ",
+   "src": "SpaceNews",
    "translated": true
   }
  ]
