@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-02T07:18:41.476Z",
+ "updated": "2026-12-03T12:04:52.493Z",
  "items": [
+  {
+   "title": "A Amazon acaba de quebrar seu próprio recorde de maior contrato de lançamento da história",
+   "link": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+   "date": "Thu, 03 Dec 2026 10:31:08 +0000",
+   "desc": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
+   "src": "Ars Technica",
+   "translated": true
+  },
+  {
+   "title": "VinFast construirá uma fábrica nas Filipinas",
+   "link": "https://cleantechnica.com/2026/12/02/vinfast-will-build-a-factory-in-the-philippines/",
+   "date": "Wed, 02 Dec 2026 15:30:31 +0000",
+   "desc": "They are building in the North but explored South Luzon sites first VIETNAMESE conglomerate Vingroup, the parent company of electric vehicle maker VinFast, cons",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "iCAUR da Chery lançado nas Filipinas",
+   "link": "https://cleantechnica.com/2026/12/02/cherys-icaur-launched-in-the-philippines/",
+   "date": "Wed, 02 Dec 2026 13:29:19 +0000",
+   "desc": "Two electrified SUV strategies in a market already full of choices Chery Group's iCAUR brand has entered the Philippine market with two SUVs that take different",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "KMI Space ganha US$ 34 milhões em STRATFI para realocar satélites",
+   "link": "https://payloadspace.com/kmi-space-wins-34m-stratfi-to-relocate-sats/",
+   "date": "Wed, 02 Dec 2026 13:10:46 +0000",
+   "desc": "While everyone’s focused on getting more satellites into orbit, the DoD is funding capabilities to help spacecraft do a lane change. The post KMI Space Wins $34",
+   "src": "Payload",
+   "translated": true
+  },
   {
    "title": "GM joga a carta Bee para impulsionar a nova bateria LMR EV",
    "link": "https://cleantechnica.com/2026/12/02/gm-lmr-ev-battery-leafcutter-bees-habitat-conservation-environment/",
@@ -15,14 +47,6 @@
    "date": "Wed, 02 Dec 2026 04:08:48 +0000",
    "desc": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications bet",
    "src": "SpaceNews",
-   "translated": true
-  },
-  {
-   "title": "Reação do Sierra Club: À medida que a falha BAAJA é aprovada na Câmara, os democratas devem aprovar uma legislação significativa sobre acessibilidade, clima e energia limpa e responsabilizar Trump",
-   "link": "https://cleantechnica.com/2026/12/01/sierra-club-reaction-as-flawed-baaja-passes-the-house-democrats-must-pass-meaningful-affordability-climate-and-clean-energy-legislation-and-hold-trump-accountable/",
-   "date": "Wed, 02 Dec 2026 01:52:52 +0000",
-   "desc": "Washington, DC — Today, the House of Representatives passed the rushed “Bipartisan American Affordability and Jobs Act of 2026.” The bill, negotiated behind clo",
-   "src": "CleanTechnica",
    "translated": true
   },
   {
@@ -42,35 +66,11 @@
    "translated": true
   },
   {
-   "title": "A IA está revolucionando a matemática e a física. O que poderia dar errado?",
-   "link": "https://cleantechnica.com/2026/12/01/ai-is-upending-mathematics-and-physics-what-could-possibly-go-wrong/",
-   "date": "Tue, 01 Dec 2026 18:12:54 +0000",
-   "desc": "This post contains 100 percent real words. No AI generated language is included. According to a report in The Guardian, AI companies are sitting on a “bombshell",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
    "title": "Exclusivo: General Galactic lança primeira missão no espaço",
    "link": "https://payloadspace.com/exclusive-general-galactic-launches-first-in-space-mission/",
    "date": "Tue, 01 Dec 2026 13:18:01 +0000",
    "desc": "The Ark mission will test Genesis, the company’s water electrolysis propulsion system, General Galactic CEO Halen Mattison told Payload. The post Exclusive: Gen",
    "src": "Payload",
-   "translated": true
-  },
-  {
-   "title": "K2 Space revela missão Vanguard a Marte em 2028",
-   "link": "https://payloadspace.com/k2-space-unveils-vanguard-mission-to-mars-in-2028/",
-   "date": "Tue, 01 Dec 2026 13:15:36 +0000",
-   "desc": "The CA-based satellite builder plans to send a satellite to orbit Mars in 2028. It’s set to be the first in a series of relatively affordable, repeatable deep s",
-   "src": "Payload",
-   "translated": true
-  },
-  {
-   "title": "Lockheed Martin Ventures investe no espaço Proteus para avançar na engenharia autônoma habilitada para IA",
-   "link": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
-   "date": "Tue, 01 Dec 2026 11:00:00 +0000",
-   "desc": "LOS ANGELES, Tuesday, Dec 1st, 2026 - Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation ",
-   "src": "SpaceNews",
    "translated": true
   }
  ]
