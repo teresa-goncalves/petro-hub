@@ -1,75 +1,75 @@
 {
- "updated": "2026-12-03T12:04:52.493Z",
+ "updated": "2026-12-04T18:25:32.108Z",
  "items": [
   {
-   "title": "A Amazon acaba de quebrar seu próprio recorde de maior contrato de lançamento da história",
-   "link": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
-   "date": "Thu, 03 Dec 2026 10:31:08 +0000",
-   "desc": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
+   "title": "Relatório sobre foguetes: Irã telefona para um amigo pedindo ICBMs; Amazon reforça capacidade de lançamento",
+   "link": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+   "date": "Fri, 04 Dec 2026 16:16:49 +0000",
+   "desc": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
    "src": "Ars Technica",
    "translated": true
   },
   {
-   "title": "VinFast construirá uma fábrica nas Filipinas",
-   "link": "https://cleantechnica.com/2026/12/02/vinfast-will-build-a-factory-in-the-philippines/",
-   "date": "Wed, 02 Dec 2026 15:30:31 +0000",
-   "desc": "They are building in the North but explored South Luzon sites first VIETNAMESE conglomerate Vingroup, the parent company of electric vehicle maker VinFast, cons",
+   "title": "O boom das baterias não torna a mineração no fundo do mar um bom negócio de metais",
+   "link": "https://cleantechnica.com/2026/12/04/the-battery-boom-does-not-make-seabed-mining-a-good-metals-business/",
+   "date": "Fri, 04 Dec 2026 15:52:52 +0000",
+   "desc": "Copper has one of the strongest long-term demand cases in the energy transition. Electricity networks, electric vehicles and industrial electrification will nee",
    "src": "CleanTechnica",
    "translated": true
   },
   {
-   "title": "iCAUR da Chery lançado nas Filipinas",
-   "link": "https://cleantechnica.com/2026/12/02/cherys-icaur-launched-in-the-philippines/",
-   "date": "Wed, 02 Dec 2026 13:29:19 +0000",
-   "desc": "Two electrified SUV strategies in a market already full of choices Chery Group's iCAUR brand has entered the Philippine market with two SUVs that take different",
+   "title": "O boom da energia solar atinge o estado vermelho profundo, mesmo antes do BAAJA",
+   "link": "https://cleantechnica.com/2026/12/04/solar-power-missouri-baaja-energy-storage-ameren/",
+   "date": "Fri, 04 Dec 2026 15:39:11 +0000",
+   "desc": "The politically conservative state of Missouri illustrates how solar power has already flexed its muscles, even before the new BAAJA permitting reform bill was ",
    "src": "CleanTechnica",
    "translated": true
   },
   {
-   "title": "KMI Space ganha US$ 34 milhões em STRATFI para realocar satélites",
-   "link": "https://payloadspace.com/kmi-space-wins-34m-stratfi-to-relocate-sats/",
-   "date": "Wed, 02 Dec 2026 13:10:46 +0000",
-   "desc": "While everyone’s focused on getting more satellites into orbit, the DoD is funding capabilities to help spacecraft do a lane change. The post KMI Space Wins $34",
+   "title": "Exclusivo: ESA utiliza Orbit Fab e DeltaVision para estudar depósitos de reabastecimento orbital",
+   "link": "https://payloadspace.com/exclusive-esa-taps-orbit-fab-deltavision-to-study-orbital-refueling-depots/",
+   "date": "Fri, 04 Dec 2026 08:00:00 +0000",
+   "desc": "The first petrol stations started popping up a decade or two after the invention of petrol-powered cars. For satellites, this milestone is taking a lot longer. ",
    "src": "Payload",
    "translated": true
   },
   {
-   "title": "GM joga a carta Bee para impulsionar a nova bateria LMR EV",
-   "link": "https://cleantechnica.com/2026/12/02/gm-lmr-ev-battery-leafcutter-bees-habitat-conservation-environment/",
-   "date": "Wed, 02 Dec 2026 05:17:03 +0000",
-   "desc": "GM pitches leafcutter bees and habitat restoration as part of a marketing plan for its new LMR EV battery, to be introduced in model year 2028. The post GM Play",
+   "title": "Superhot Geothermal Startup TerraWave sai do modo furtivo",
+   "link": "https://cleantechnica.com/2026/12/03/laser-drilling-geothermal-superhot-terrawave/",
+   "date": "Fri, 04 Dec 2026 02:30:37 +0000",
+   "desc": "Superhot geothermal resources are in the sights of the startup TerraWave, which is developing a laser-based drilling system to pare costs down to the bone. The ",
    "src": "CleanTechnica",
    "translated": true
   },
   {
-   "title": "Tyvak International conclui missão LIDE após demonstrações 5G bem-sucedidas em órbita",
-   "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
-   "date": "Wed, 02 Dec 2026 04:08:48 +0000",
-   "desc": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications bet",
-   "src": "SpaceNews",
-   "translated": true
-  },
-  {
-   "title": "Empresa alemã aposta em foguete superpesado após lançamento histórico",
-   "link": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
-   "date": "Tue, 01 Dec 2026 21:21:33 +0000",
-   "desc": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
+   "title": "As seis etapas da NSA para se preparar para a criptografia pós-quântica",
+   "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+   "date": "Thu, 03 Dec 2026 22:46:16 +0000",
+   "desc": "Preparing for quantum-safe encryption means securing today's systems.",
    "src": "Ars Technica",
    "translated": true
   },
   {
-   "title": "FCC aprova plano de data center SpaceX",
-   "link": "https://payloadspace.com/fcc-oks-spacex-data-center-plan/",
-   "date": "Tue, 01 Dec 2026 18:45:00 +0000",
-   "desc": "Orbital data centers are one step closer to becoming a reality, clearing a major policy hurdle that opens the doors to millions of data centers in space. The po",
+   "title": "ICON está produzindo e vendendo poeira lunar simulada",
+   "link": "https://payloadspace.com/icon-is-producing-and-selling-simulated-moon-dust/",
+   "date": "Thu, 03 Dec 2026 21:44:10 +0000",
+   "desc": "\"To build on the Moon, you have to test on Earth with material that behaves like it would on the Moon.\" The post ICON is Producing and Selling Simulated Moon Du",
    "src": "Payload",
    "translated": true
   },
   {
-   "title": "Exclusivo: General Galactic lança primeira missão no espaço",
-   "link": "https://payloadspace.com/exclusive-general-galactic-launches-first-in-space-mission/",
-   "date": "Tue, 01 Dec 2026 13:18:01 +0000",
-   "desc": "The Ark mission will test Genesis, the company’s water electrolysis propulsion system, General Galactic CEO Halen Mattison told Payload. The post Exclusive: Gen",
+   "title": "Amazon reforça regras de segurança depois que brinquedos de IA ensinam crianças sobre facas e sexo",
+   "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+   "date": "Thu, 03 Dec 2026 21:38:30 +0000",
+   "desc": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+   "src": "Ars Technica",
+   "translated": true
+  },
+  {
+   "title": "Exclusivo: plataforma de IA da VXB usada para projetar componentes críticos para Eclipse",
+   "link": "https://payloadspace.com/exclusive-eclipse-vxbs-ai-platform/",
+   "date": "Thu, 03 Dec 2026 14:00:00 +0000",
+   "desc": "AI can do a lot these days, from building a shopping list to designing a super low cost Hall-effect thruster for your satellite. The post Exclusive: VXB’s AI Pl",
    "src": "Payload",
    "translated": true
   }
