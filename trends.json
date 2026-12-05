@@ -1,28 +1,52 @@
 {
- "updated": "2026-12-04T18:25:32.108Z",
+ "updated": "2026-12-05T18:26:28.805Z",
  "items": [
+  {
+   "title": "O teste do caminhão a hidrogênio na Europa, no valor de 28 milhões de euros, foi atrasado, subutilizado e falhou no teste comercial",
+   "link": "https://cleantechnica.com/2026/12/05/h2haul-hydrogen-truck-trial-commercial-failure/",
+   "date": "Sat, 05 Dec 2026 14:47:29 +0000",
+   "desc": "Europe's H2Haul project failed to demonstrate commercially viable hydrogen trucking. It had a €28.1 million budget, took 95 months instead of the planned 60, an",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "TCA UE-Reino Unido: O teste decisivo fracassado para “Made in Europe”",
+   "link": "https://cleantechnica.com/2026/12/04/eu-uk-tca-the-failed-litmus-test-for-made-in-europe/",
+   "date": "Sat, 05 Dec 2026 00:19:50 +0000",
+   "desc": "The EU Commission has officially proposed to once again delay the EU-UK Trade and Cooperation Agreement (TCA) Rules of Origin for electric vehicles. The Europea",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "XPENG melhora a eficiência do driver com Turing AI Co-Driving e VLA Adaptive Deceleration",
+   "link": "https://cleantechnica.com/2026/12/04/xpeng-improves-driver-efficiency-with-turing-ai-co-driving-vla-adaptive-deceleration/",
+   "date": "Fri, 04 Dec 2026 21:03:20 +0000",
+   "desc": "By applying a level of intelligence, XPENG is improving the efficiency of human drivers. The combination of Turing AI Co-driving and VLA Adaptive Deceleration p",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "O Chrome deixará de confiar em certificados HTTPS populares em março",
+   "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+   "date": "Fri, 04 Dec 2026 20:09:20 +0000",
+   "desc": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+   "src": "Ars Technica",
+   "translated": true
+  },
+  {
+   "title": "Ars Live: Como garantir que a IA beneficie a sociedade",
+   "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+   "date": "Fri, 04 Dec 2026 19:48:39 +0000",
+   "desc": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+   "src": "Ars Technica",
+   "translated": true
+  },
   {
    "title": "Relatório sobre foguetes: Irã telefona para um amigo pedindo ICBMs; Amazon reforça capacidade de lançamento",
    "link": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
    "date": "Fri, 04 Dec 2026 16:16:49 +0000",
    "desc": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
    "src": "Ars Technica",
-   "translated": true
-  },
-  {
-   "title": "O boom das baterias não torna a mineração no fundo do mar um bom negócio de metais",
-   "link": "https://cleantechnica.com/2026/12/04/the-battery-boom-does-not-make-seabed-mining-a-good-metals-business/",
-   "date": "Fri, 04 Dec 2026 15:52:52 +0000",
-   "desc": "Copper has one of the strongest long-term demand cases in the energy transition. Electricity networks, electric vehicles and industrial electrification will nee",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "O boom da energia solar atinge o estado vermelho profundo, mesmo antes do BAAJA",
-   "link": "https://cleantechnica.com/2026/12/04/solar-power-missouri-baaja-energy-storage-ameren/",
-   "date": "Fri, 04 Dec 2026 15:39:11 +0000",
-   "desc": "The politically conservative state of Missouri illustrates how solar power has already flexed its muscles, even before the new BAAJA permitting reform bill was ",
-   "src": "CleanTechnica",
    "translated": true
   },
   {
@@ -34,35 +58,11 @@
    "translated": true
   },
   {
-   "title": "Superhot Geothermal Startup TerraWave sai do modo furtivo",
-   "link": "https://cleantechnica.com/2026/12/03/laser-drilling-geothermal-superhot-terrawave/",
-   "date": "Fri, 04 Dec 2026 02:30:37 +0000",
-   "desc": "Superhot geothermal resources are in the sights of the startup TerraWave, which is developing a laser-based drilling system to pare costs down to the bone. The ",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "As seis etapas da NSA para se preparar para a criptografia pós-quântica",
-   "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
-   "date": "Thu, 03 Dec 2026 22:46:16 +0000",
-   "desc": "Preparing for quantum-safe encryption means securing today's systems.",
-   "src": "Ars Technica",
-   "translated": true
-  },
-  {
    "title": "ICON está produzindo e vendendo poeira lunar simulada",
    "link": "https://payloadspace.com/icon-is-producing-and-selling-simulated-moon-dust/",
    "date": "Thu, 03 Dec 2026 21:44:10 +0000",
    "desc": "\"To build on the Moon, you have to test on Earth with material that behaves like it would on the Moon.\" The post ICON is Producing and Selling Simulated Moon Du",
    "src": "Payload",
-   "translated": true
-  },
-  {
-   "title": "Amazon reforça regras de segurança depois que brinquedos de IA ensinam crianças sobre facas e sexo",
-   "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-   "date": "Thu, 03 Dec 2026 21:38:30 +0000",
-   "desc": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
-   "src": "Ars Technica",
    "translated": true
   },
   {
