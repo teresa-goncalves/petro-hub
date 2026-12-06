@@ -1,14 +1,7 @@
 {
- "updated": "2026-12-05T18:03:19.735Z",
+ "updated": "2026-12-06T17:55:42.115Z",
  "source": "https://ll.thespacedevs.com",
  "items": [
-  {
-   "d": "05",
-   "mo": "DEZ",
-   "missao": "Falcon 9 · NROL-132",
-   "sub": "SpaceX · Vandenberg, Califórnia (EUA) · 05/12, 16:48 (Brasília) · carga militar/classificada",
-   "net": "2026-12-05T19:48:00Z"
-  },
   {
    "d": "07",
    "mo": "DEZ",
@@ -55,6 +48,13 @@
    "d": "--",
    "mo": "",
    "missao": "Falcon 9 · Amazon Leo (LF-04)",
+   "sub": "SpaceX · Cabo Canaveral, Flórida (EUA) · data a confirmar · comunicações",
+   "net": "2026-12-31T00:00:00Z"
+  },
+  {
+   "d": "--",
+   "mo": "",
+   "missao": "Falcon 9 · Globalstar 2-R Mission 2 (x 9)",
    "sub": "SpaceX · Cabo Canaveral, Flórida (EUA) · data a confirmar · comunicações",
    "net": "2026-12-31T00:00:00Z"
   }
