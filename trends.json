@@ -1,76 +1,76 @@
 {
- "updated": "2026-12-07T23:21:36.311Z",
+ "updated": "2026-12-08T21:35:47.384Z",
  "items": [
   {
-   "title": "Paradox admite escrita assistida por IA depois que fãs de Crusader Kings 3 suspeitam",
-   "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-   "date": "Mon, 07 Dec 2026 17:52:54 +0000",
-   "desc": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
-   "src": "Ars Technica",
-   "translated": true
-  },
-  {
-   "title": "Ars Live: Como garantir que a IA beneficie a sociedade",
-   "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-   "date": "Mon, 07 Dec 2026 16:00:39 +0000",
-   "desc": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-   "src": "Ars Technica",
-   "translated": true
-  },
-  {
-   "title": "A IA está revolucionando a matemática e a física. Devemos nos preocupar?",
-   "link": "https://cleantechnica.com/2026/12/07/ai-is-upending-mathematics-and-physics-should-we-be-concerned/",
-   "date": "Mon, 07 Dec 2026 15:22:23 +0000",
-   "desc": "This post contains 100 percent real words. No AI generated language is included. According to a report in The Guardian, AI companies are sitting on a “bombshell",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "As negociações sobre a fusão SpaceX-Tesla, repetidas e interrompidas, estão encerradas novamente",
-   "link": "https://cleantechnica.com/2026/12/07/tesla-spacex-merger-sec-filing-final-maybe/",
-   "date": "Mon, 07 Dec 2026 14:55:13 +0000",
-   "desc": "Is Tesla really being left to twist in the wind? Or, considering the reports about SpaceX's behavior in the Ukraine and Iran wars, does Tesla come out the winne",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "As necessidades de hidrogénio da Europa aumentam 2,7 vezes quando opções industriais mais baratas são bloqueadas",
-   "link": "https://cleantechnica.com/2026/12/07/europes-hydrogen-needs-jump-2-7-times-when-cheaper-industrial-options-are-blocked/",
-   "date": "Mon, 07 Dec 2026 14:30:16 +0000",
-   "desc": "Europe's hydrogen infrastructure plans depend on what its factories, airlines and shipping companies can buy instead. A new TFIE Strategy scenario analysis find",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "Tidal está se livrando de 29 milhões de músicas de IA que ninguém pediu",
-   "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
-   "date": "Mon, 07 Dec 2026 14:27:44 +0000",
-   "desc": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
-   "src": "Ars Technica",
-   "translated": true
-  },
-  {
-   "title": "Almirante dos EUA cita ‘descaramento’ do teste de armas espaciais chinesas",
-   "link": "https://payloadspace.com/us-admiral-cites-brazenness-of-chinese-space-weapon-test/",
-   "date": "Mon, 07 Dec 2026 13:00:08 +0000",
-   "desc": "US military officials have publicly confirmed that China recently tested a new kind of space weapon, designed to intercept a ground-launched missile from orbit.",
+   "title": "Tecnologia MDA Space Canadarm3 reaproveitada para base lunar",
+   "link": "https://payloadspace.com/mda-space-canadarm3-tech-repurposed-for-moon-base/",
+   "date": "Tue, 08 Dec 2026 20:49:28 +0000",
+   "desc": "The robotic arm originally designed by Canada to support Gateway is moving from lunar orbit to the Moon’s surface. The post MDA Space Canadarm3 Tech Repurposed ",
    "src": "Payload",
    "translated": true
   },
   {
-   "title": "Zeno Power garante fornecimento plurianual de combustível nuclear de Oklo",
-   "link": "https://payloadspace.com/zeno-power-secures-multi-year-nuclear-fuel-supply-from-oklo/",
-   "date": "Mon, 07 Dec 2026 12:30:00 +0000",
-   "desc": "Zeno Power just topped up its tank for the next few years. The post Zeno Power Secures Multi-Year Nuclear Fuel Supply From Oklo appeared first on Payload.",
+   "title": "Governo dos EUA afrouxa bloqueio às aprovações de energia eólica",
+   "link": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+   "date": "Tue, 08 Dec 2026 20:14:43 +0000",
+   "desc": "The recent infrastructure law may be driving the approvals.",
+   "src": "Ars Technica",
+   "translated": true
+  },
+  {
+   "title": "Presidente da Microsoft diz que modelos de IA conversam usando “linguagem” que os humanos não entendem",
+   "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+   "date": "Tue, 08 Dec 2026 19:44:47 +0000",
+   "desc": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+   "src": "Ars Technica",
+   "translated": true
+  },
+  {
+   "title": "New York Times processa SpaceX para impedir Grok de roubar notícias em tempo real",
+   "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+   "date": "Tue, 08 Dec 2026 19:22:29 +0000",
+   "desc": "NYT wants all Grok models trained on its articles destroyed.",
+   "src": "Ars Technica",
+   "translated": true
+  },
+  {
+   "title": "Solar comercial no telhado sobrevive ao OBBB e se prepara para uma nova explosão de atividade",
+   "link": "https://cleantechnica.com/2026/12/08/baaja-commercial-rooftop-solar-community-cbre-us/",
+   "date": "Tue, 08 Dec 2026 16:43:15 +0000",
+   "desc": "OBBB or not, activity continues to stir in the commercial rooftop solar industry, with an assist from the community solar movement. The post Commercial Rooftop ",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "Craft Prospect constrói as bases do Espaço Inteligente, Seguro",
+   "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+   "date": "Tue, 08 Dec 2026 16:09:19 +0000",
+   "desc": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operato",
+   "src": "SpaceNews",
+   "translated": true
+  },
+  {
+   "title": "250 Gigawatts - Isso é Gigawatts - de energia solar liberada pelas novas reformas BAAJA",
+   "link": "https://cleantechnica.com/2026/12/08/solar-power-capacity-doubles-us-baaja-seia-report/",
+   "date": "Tue, 08 Dec 2026 13:18:31 +0000",
+   "desc": "Solar power advocates are looking forward to a fresh burst of activity once the new BAAJA permitting reforms kick in. The post 250 Gigawatts - That's Gigawatts ",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "Astrion lança uma plataforma para ajudar as tropas a tomar decisões mais rápidas",
+   "link": "https://payloadspace.com/astrion-launches-a-platform-to-help-troops-make-quicker-decisions/",
+   "date": "Tue, 08 Dec 2026 12:57:01 +0000",
+   "desc": "In warfare, timing is everything. The post Astrion Launches a Platform to Help Troops Make Quicker Decisions appeared first on Payload.",
    "src": "Payload",
    "translated": true
   },
   {
-   "title": "Exclusivo: ESA utiliza Orbit Fab e DeltaVision para estudar depósitos de reabastecimento orbital",
-   "link": "https://payloadspace.com/exclusive-esa-taps-orbit-fab-deltavision-to-study-orbital-refueling-depots/",
-   "date": "Fri, 04 Dec 2026 08:00:00 +0000",
-   "desc": "The first petrol stations started popping up a decade or two after the invention of petrol-powered cars. For satellites, this milestone is taking a lot longer. ",
-   "src": "Payload",
+   "title": "Elon Musk tem aprovação para lançar 1 milhão de satélites. Um astrônomo explica como isso afetaria o céu.",
+   "link": "https://cleantechnica.com/2026/12/07/elon-musk-has-approval-to-launch-1-million-satellites-an-astronomer-explains-how-this-would-impact-the-sky/",
+   "date": "Tue, 08 Dec 2026 04:00:22 +0000",
+   "desc": "By Michael J. I. Brown, Monash University This week, on the eve the Thanksgiving holiday, the United States Federal Communications Commission approved SpaceX’s ",
+   "src": "CleanTechnica",
    "translated": true
   }
  ]
