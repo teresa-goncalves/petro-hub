@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-08T21:35:47.384Z",
+ "updated": "2026-12-10T00:23:17.402Z",
  "items": [
+  {
+   "title": "O orbitador Mars Odyssey da NASA fica sem combustível após 25 anos",
+   "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+   "date": "Wed, 09 Dec 2026 23:04:03 +0000",
+   "desc": "\"There is a time for many words, and there is also a time for sleep.\"",
+   "src": "Ars Technica",
+   "translated": true
+  },
+  {
+   "title": "Google criará computador quântico no MIT em 2028",
+   "link": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
+   "date": "Wed, 09 Dec 2026 20:36:12 +0000",
+   "desc": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
+   "src": "Ars Technica",
+   "translated": true
+  },
+  {
+   "title": "A avaliação altíssima da Tesla é a razão pela qual Tesla e SpaceX não estão se fundindo? Ou é da SpaceX?",
+   "link": "https://cleantechnica.com/2026/12/09/is-wild-tesla-valuation-the-reason-tesla-spacex-arent-merging-or-spacexs/",
+   "date": "Wed, 09 Dec 2026 14:55:41 +0000",
+   "desc": "Foolishly, apparently, I wrote on Sunday that I couldn't see the Tesla–SpaceX merger not going through. That's what Elon Musk wanted, and Elon typically gets hi",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "Um ano após a retirada de 43 ônibus a hidrogênio, Wrightbus lista um fornecedor diferente de baterias",
+   "link": "https://cleantechnica.com/2026/12/09/wrightbus-hydrogen-buses-battery-supplier/",
+   "date": "Wed, 09 Dec 2026 14:07:06 +0000",
+   "desc": "A year after the Crawley withdrawal, Wrightbus lists a different battery supplier. The evidence exposes long-term fleet support risks. The post A Year After 43 ",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "AnySignal lança AstroModem S1, o primeiro rádio compatível com SDN disponível em escala comercial",
+   "link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
+   "date": "Wed, 09 Dec 2026 14:00:00 +0000",
+   "desc": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across al",
+   "src": "SpaceNews",
+   "translated": true
+  },
+  {
+   "title": "Afinal, talvez a GM esteja certa sobre essas baterias EV ricas em manganês",
+   "link": "https://cleantechnica.com/2026/12/08/ev-batteries-lmr-research-argonne-oak-ridge-us/",
+   "date": "Wed, 09 Dec 2026 01:39:39 +0000",
+   "desc": "Lithium Manganese-Rich (LMR) EV batteries get a thumbs-up from a new study conducted by researchers from two Department of Energy laboratories and academic part",
+   "src": "CleanTechnica",
+   "translated": true
+  },
   {
    "title": "Tecnologia MDA Space Canadarm3 reaproveitada para base lunar",
    "link": "https://payloadspace.com/mda-space-canadarm3-tech-repurposed-for-moon-base/",
@@ -10,51 +58,11 @@
    "translated": true
   },
   {
-   "title": "Governo dos EUA afrouxa bloqueio às aprovações de energia eólica",
-   "link": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
-   "date": "Tue, 08 Dec 2026 20:14:43 +0000",
-   "desc": "The recent infrastructure law may be driving the approvals.",
-   "src": "Ars Technica",
-   "translated": true
-  },
-  {
-   "title": "Presidente da Microsoft diz que modelos de IA conversam usando “linguagem” que os humanos não entendem",
-   "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-   "date": "Tue, 08 Dec 2026 19:44:47 +0000",
-   "desc": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-   "src": "Ars Technica",
-   "translated": true
-  },
-  {
-   "title": "New York Times processa SpaceX para impedir Grok de roubar notícias em tempo real",
-   "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-   "date": "Tue, 08 Dec 2026 19:22:29 +0000",
-   "desc": "NYT wants all Grok models trained on its articles destroyed.",
-   "src": "Ars Technica",
-   "translated": true
-  },
-  {
-   "title": "Solar comercial no telhado sobrevive ao OBBB e se prepara para uma nova explosão de atividade",
-   "link": "https://cleantechnica.com/2026/12/08/baaja-commercial-rooftop-solar-community-cbre-us/",
-   "date": "Tue, 08 Dec 2026 16:43:15 +0000",
-   "desc": "OBBB or not, activity continues to stir in the commercial rooftop solar industry, with an assist from the community solar movement. The post Commercial Rooftop ",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "Craft Prospect constrói as bases do Espaço Inteligente, Seguro",
+   "title": "Craft Prospect constrói as bases do espaço inteligente e seguro",
    "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
    "date": "Tue, 08 Dec 2026 16:09:19 +0000",
    "desc": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operato",
    "src": "SpaceNews",
-   "translated": true
-  },
-  {
-   "title": "250 Gigawatts - Isso é Gigawatts - de energia solar liberada pelas novas reformas BAAJA",
-   "link": "https://cleantechnica.com/2026/12/08/solar-power-capacity-doubles-us-baaja-seia-report/",
-   "date": "Tue, 08 Dec 2026 13:18:31 +0000",
-   "desc": "Solar power advocates are looking forward to a fresh burst of activity once the new BAAJA permitting reforms kick in. The post 250 Gigawatts - That's Gigawatts ",
-   "src": "CleanTechnica",
    "translated": true
   },
   {
@@ -63,14 +71,6 @@
    "date": "Tue, 08 Dec 2026 12:57:01 +0000",
    "desc": "In warfare, timing is everything. The post Astrion Launches a Platform to Help Troops Make Quicker Decisions appeared first on Payload.",
    "src": "Payload",
-   "translated": true
-  },
-  {
-   "title": "Elon Musk tem aprovação para lançar 1 milhão de satélites. Um astrônomo explica como isso afetaria o céu.",
-   "link": "https://cleantechnica.com/2026/12/07/elon-musk-has-approval-to-launch-1-million-satellites-an-astronomer-explains-how-this-would-impact-the-sky/",
-   "date": "Tue, 08 Dec 2026 04:00:22 +0000",
-   "desc": "By Michael J. I. Brown, Monash University This week, on the eve the Thanksgiving holiday, the United States Federal Communications Commission approved SpaceX’s ",
-   "src": "CleanTechnica",
    "translated": true
   }
  ]
