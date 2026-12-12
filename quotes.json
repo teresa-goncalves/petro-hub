@@ -1,68 +1,68 @@
 {
- "updated": "2026-12-11T21:14:53.014Z",
+ "updated": "2026-12-12T11:21:29.614Z",
  "quotes": [
   {
    "sym": "BZ=F",
    "name": "Petróleo Brent",
    "group": "commodity",
-   "price": 82.98,
-   "changePct": -5.89,
+   "price": 83.04,
+   "changePct": -5.82,
    "currency": "USD"
   },
   {
    "sym": "PBR",
    "name": "Petrobras (ADR)",
    "group": "oil",
-   "price": 15.58,
-   "changePct": -4.09,
+   "price": 15.56,
+   "changePct": -4.19,
    "currency": "USD"
   },
   {
    "sym": "SHEL",
    "name": "Shell",
    "group": "oil",
-   "price": 92.56,
-   "changePct": -5.43,
+   "price": 92.55,
+   "changePct": -5.44,
    "currency": "USD"
   },
   {
    "sym": "XOM",
    "name": "ExxonMobil",
    "group": "oil",
-   "price": 152.53,
-   "changePct": -5.27,
+   "price": 152.54,
+   "changePct": -5.26,
    "currency": "USD"
   },
   {
    "sym": "CVX",
    "name": "Chevron",
    "group": "oil",
-   "price": 198.4,
-   "changePct": -5.56,
+   "price": 198.47,
+   "changePct": -5.53,
    "currency": "USD"
   },
   {
    "sym": "TTE",
    "name": "TotalEnergies",
    "group": "oil",
-   "price": 81.79,
-   "changePct": -4.7,
+   "price": 81.84,
+   "changePct": -4.64,
    "currency": "USD"
   },
   {
    "sym": "BP",
    "name": "BP",
    "group": "oil",
-   "price": 41.76,
-   "changePct": -5.59,
+   "price": 41.78,
+   "changePct": -5.54,
    "currency": "USD"
   },
   {
    "sym": "EQNR",
    "name": "Equinor",
    "group": "oil",
-   "price": 36.68,
-   "changePct": -6.93,
+   "price": 36.69,
+   "changePct": -6.9,
    "currency": "USD"
   },
   {
@@ -109,8 +109,8 @@
    "sym": "CCJ",
    "name": "Cameco (urânio)",
    "group": "new",
-   "price": 63.54,
-   "changePct": 1.5,
+   "price": 63.53,
+   "changePct": 1.49,
    "currency": "USD"
   },
   {
@@ -125,16 +125,16 @@
    "sym": "USDBRL=X",
    "name": "Dólar (USD/BRL)",
    "group": "fx",
-   "price": 5.75,
-   "changePct": -0.45,
+   "price": 5.74,
+   "changePct": -0.58,
    "currency": "BRL"
   },
   {
    "sym": "EURBRL=X",
    "name": "Euro (EUR/BRL)",
    "group": "fx",
-   "price": 6.2,
-   "changePct": -0.25,
+   "price": 6.19,
+   "changePct": -0.41,
    "currency": "BRL"
   }
  ]
