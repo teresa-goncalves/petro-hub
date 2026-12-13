@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-12T02:54:32.903Z",
+ "updated": "2026-12-13T01:36:33.593Z",
  "items": [
+  {
+   "title": "Por que a energia anti-renovável é um princípio conservador?",
+   "link": "https://cleantechnica.com/2026/12/12/why-is-anti-renewable-energy-a-conservative-principle/",
+   "date": "Sat, 12 Dec 2026 16:35:32 +0000",
+   "desc": "While I was editing David Waterworth's article on Australia's renewable energy progress last night, a few lines caught my attention and got me reflecting. David",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "As baterias EV de sulfeto de estado sólido estão rindo por último",
+   "link": "https://cleantechnica.com/2026/12/12/ev-batteries-solid-state-sulfide-gender-gap-adden-energy/",
+   "date": "Sat, 12 Dec 2026 15:14:11 +0000",
+   "desc": "What's the argument against EVs when an affordable (emphasis on affordable) EV can recharge its battery as fast as a gasmobile can re-gas? The post Solid-State ",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "À venda: programa espacial personalizado, pronto para lançamento",
+   "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+   "date": "Sat, 12 Dec 2026 12:11:14 +0000",
+   "desc": "Countries no longer need a national space program. What does that mean for geopolitics?",
+   "src": "Ars Technica",
+   "translated": true
+  },
+  {
+   "title": "Astronauta, cartas de outras pessoas para Arthur C. Clarke precisam de sua ajuda para digitalizar",
+   "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+   "date": "Sat, 12 Dec 2026 11:00:57 +0000",
+   "desc": "95,000 pages: A transcription odyssey.",
+   "src": "Ars Technica",
+   "translated": true
+  },
+  {
+   "title": "Austrália avança em direção à sua meta de energia renovável, apesar dos obstáculos e dos pessimistas",
+   "link": "https://cleantechnica.com/2026/12/11/australia-progresses-to-its-renewable-energy-target-despite-obstacles-naysayers/",
+   "date": "Sat, 12 Dec 2026 04:57:17 +0000",
+   "desc": "Despite the hard data and frequent records in renewable generation being exceeded, there are still some who continue to talk down Australia's progress towards i",
+   "src": "CleanTechnica",
+   "translated": true
+  },
   {
    "title": "Ars está procurando contratar um repórter sênior de IA – inscreva-se se for você!",
    "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
@@ -10,51 +50,11 @@
    "translated": true
   },
   {
-   "title": "A Voyager 1 parou de se comunicar, então a NASA tentou desligá-la e ligá-la novamente",
-   "link": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
-   "date": "Fri, 11 Dec 2026 20:07:30 +0000",
-   "desc": "Voyager 1 is now more than one light-day from Earth.",
-   "src": "Ars Technica",
-   "translated": true
-  },
-  {
-   "title": "myQ revisa os termos de serviço após buscar direitos “irrevogáveis” às filmagens dos usuários",
-   "link": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
-   "date": "Fri, 11 Dec 2026 18:41:06 +0000",
-   "desc": "Previous terms forced users to allow their footage to be used for AI training.",
-   "src": "Ars Technica",
-   "translated": true
-  },
-  {
-   "title": "Exército dos EUA testa mais veículos elétricos sem motorista do que nunca",
-   "link": "https://cleantechnica.com/2026/12/11/driverless-evs-us-defense-army-autonomous-fleet/",
-   "date": "Fri, 11 Dec 2026 14:34:02 +0000",
-   "desc": "US self-driving vehicle innovators are lending their expertise to a driverless EV demonstration project at Fort Benning as part of a broader project to bring au",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
    "title": "Amazon Leo assina acordo de lançamento com a Relativity Space",
    "link": "https://payloadspace.com/amazon-leo-signs-launch-deal-with-relativity-space/",
    "date": "Fri, 11 Dec 2026 12:58:56 +0000",
    "desc": "Launch is big business—even, apparently, for companies who’ve yet to reach orbit. The post Amazon Leo Signs Launch Deal with Relativity Space appeared first on ",
    "src": "Payload",
-   "translated": true
-  },
-  {
-   "title": "Aquecimento e resfriamento geotérmico podem reduzir custos e carbono em edifícios nos EUA",
-   "link": "https://cleantechnica.com/2026/12/10/geothermal-heating-cooling-can-cut-costs-carbon-in-us-buildings/",
-   "date": "Fri, 11 Dec 2026 04:57:55 +0000",
-   "desc": "With federal tax credits available through 2034, schools, cities and public utilities have a chance to implement geothermal heating and cooling. Here's how it w",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "Autonomia Rivian e Dia da IA ​​2026",
-   "link": "https://cleantechnica.com/2026/12/10/rivian-autonomy-ai-day-2026/",
-   "date": "Fri, 11 Dec 2026 04:50:27 +0000",
-   "desc": "Point to Point Autonomy+, D2 with Uber, and a Smarter Rivian Assistant At our second Autonomy &#38; AI Day, guests got a behind-the-scenes look at where Rivian ",
-   "src": "CleanTechnica",
    "translated": true
   },
   {
