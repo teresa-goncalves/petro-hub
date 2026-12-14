@@ -1,20 +1,13 @@
 {
- "updated": "2026-12-13T01:13:04.103Z",
+ "updated": "2026-12-14T00:59:21.739Z",
  "source": "https://ll.thespacedevs.com",
  "items": [
   {
    "d": "13",
    "mo": "DEZ",
-   "missao": "Electron · BlackSky Gen-3 6",
-   "sub": "Rocket Lab · Mahia (Nova Zelândia) · 13/12, 09:15 (Brasília) · observação da Terra",
-   "net": "2026-12-13T12:15:00Z"
-  },
-  {
-   "d": "13",
-   "mo": "DEZ",
    "missao": "Falcon 9 · USSF-321",
-   "sub": "SpaceX · Vandenberg, Califórnia (EUA) · 13/12, 21:11 (Brasília) · carga militar/classificada",
-   "net": "2026-12-14T00:11:00Z"
+   "sub": "SpaceX · Vandenberg, Califórnia (EUA) · 13/12, 23:10 (Brasília) · carga militar/classificada",
+   "net": "2026-12-14T02:10:58Z"
   },
   {
    "d": "14",
@@ -26,9 +19,9 @@
   {
    "d": "14",
    "mo": "DEZ",
-   "missao": "HASTE · Blizzard",
-   "sub": "Rocket Lab · Wallops, Virgínia (EUA) · 14/12, 14:30 (Brasília) · carga militar/classificada",
-   "net": "2026-12-14T17:30:00Z"
+   "missao": "Electron · BlackSky Gen-3 6",
+   "sub": "Rocket Lab · Mahia (Nova Zelândia) · 14/12, 09:00 (Brasília) · observação da Terra",
+   "net": "2026-12-14T12:00:00Z"
   },
   {
    "d": "15",
@@ -36,6 +29,13 @@
    "missao": "Kinetica 1 · carga não divulgada",
    "sub": "CAS Space · Haiyang · plataforma marítima (China) · 15/12, 00:15 (Brasília)",
    "net": "2026-12-15T03:15:00Z"
+  },
+  {
+   "d": "15",
+   "mo": "DEZ",
+   "missao": "HASTE · Blizzard",
+   "sub": "Rocket Lab · Wallops, Virgínia (EUA) · 15/12, 14:30 (Brasília) · carga militar/classificada",
+   "net": "2026-12-15T17:30:00Z"
   },
   {
    "d": "16",
