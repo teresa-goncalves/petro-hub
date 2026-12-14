@@ -1,5 +1,95 @@
 [
  {
+  "title": "A crise energética da Europa força o regresso aos combustíveis fósseis",
+  "link": "https://oilprice.com/Energy/Energy-General/Europes-Energy-Crisis-Forces-a-Return-to-Fossil-Fuels.html",
+  "date": "Sun, 13 Dec 2026 18:00:00 -0600",
+  "desc": "The European Union has less than three weeks left to access Russian gas before its ban on all purchases takes effect on January 1. Germany is burning coal and f",
+  "src": "OilPrice",
+  "reg": "INT",
+  "translated": true
+ },
+ {
+  "title": "Exxon atinge 1,1 milhão de barris por dia na Guiana, mas seu mais novo bloco está no limbo",
+  "link": "https://oilprice.com/Energy/Crude-Oil/Exxon-Hits-11-Million-Bpd-in-Guyana-but-Its-Newest-Block-Is-in-Limbo.html",
+  "date": "Sun, 13 Dec 2026 16:00:00 -0600",
+  "desc": "ExxonMobil has gained control of an offshore oil block next to its operated Stabroek in Guyana, where the consortium led by the U.S. supermajor has boosted oil ",
+  "src": "OilPrice",
+  "reg": "INT",
+  "translated": true
+ },
+ {
+  "title": "Igarapé põe biodigestores em cinco escolas e faz gás com restos da cantina, mas projeto de lei estadual aguarda relator",
+  "link": "https://clickpetroleoegas.com.br/igarape-poe-biodigestores-em-cinco-escolas-e-faz-gas-com-restos-da-cantina-mas-projeto-de-lei-estadual-aguarda-relator-mhbb01/",
+  "date": "Sun, 13 Dec 2026 21:57:39 +0000",
+  "desc": "Cinco escolas municipais e o centro ambiental de Igarapé receberam seis biodigestores da Gasmig, e o PL 3.899/25, que quer levar a ideia a escolas, creches e ho",
+  "src": "ClickPetróleoeGás",
+  "reg": "BR",
+  "translated": false
+ },
+ {
+  "title": "Usinas ganham ferramenta gratuita para produzir combustível de aviação e biometano até 2029",
+  "link": "https://clickpetroleoegas.com.br/usinas-ganham-ferramenta-gratuita-para-produzir-combustivel-de-aviacao-e-biometano-ate-2029-rpc95/",
+  "date": "Sun, 13 Dec 2026 17:51:40 +0000",
+  "desc": "Com execução prevista entre 2027 e 2029, projeto aprovado pelo CNPq vai oferecer modelos matemáticos e gêmeos digitais gratuitos para usinas sucroenergéticas av",
+  "src": "ClickPetróleoeGás",
+  "reg": "BR",
+  "translated": false
+ },
+ {
+  "title": "Biocombustíveis colocam o Brasil na liderança da transição energética e evitam 78,1 milhões de toneladas de CO₂",
+  "link": "https://clickpetroleoegas.com.br/biocombustiveis-colocam-o-brasil-na-lideranca-da-transicao-energetica-e-evitam-781-milhoes-de-toneladas-de-co%e2%82%82-rpc95/",
+  "date": "Sun, 13 Dec 2026 17:24:37 +0000",
+  "desc": "Etanol, biodiesel e biometano ganham espaço no transporte pesado e no campo onde a bateria ainda custa caro, abrindo novos mercados para soja, milho, cana-de-aç",
+  "src": "ClickPetróleoeGás",
+  "reg": "BR",
+  "translated": false
+ },
+ {
+  "title": "A ARÁBIA SAUDITA DESTRÓI PRISÃO NO IÊMEM. TERRORISTAS HOUTHIS REAGEM E DESTROEM PARTE DE UM OLEODUTO SAUDITA",
+  "link": "https://petronoticias.com.br/a-arabia-saudita-destroi-prisao-no-iemem-terroristas-houthis-reagem-e-destroem-parte-de-um-oleoduto-saudita/",
+  "date": "Sun, 13 Dec 2026 15:10:05 +0000",
+  "desc": "&#160; Os terroristas Houthis, apoiados pelo Irã, reivindicaram as autorias dos cinco ataques lançados contra a Arábia Saudita, destruindo parte do porto de Jed",
+  "src": "Petronotícias",
+  "reg": "BR",
+  "translated": false
+ },
+ {
+  "title": "Usina de biodiesel de R$ 280 milhões em Santa Catarina chega a 92% das obras e inicia testes dos equipamentos industriais",
+  "link": "https://clickpetroleoegas.com.br/usina-de-biodiesel-de-r-280-milhoes-em-santa-catarina-chega-a-92-das-obras-e-inicia-testes-dos-equipamentos-industriais-rpc95/",
+  "date": "Sun, 13 Dec 2026 15:03:41 +0000",
+  "desc": "Projetada para produzir até 1,15 milhão de litros diários do biocombustível, a nova unidade da Cooperalfa em Chapecó já iniciou os testes a frio e vai processar",
+  "src": "ClickPetróleoeGás",
+  "reg": "BR",
+  "translated": false
+ },
+ {
+  "title": "Empresa japonesa vai transformar antiga refinaria de petróleo em fábrica para produzir 400 mi de litros de combustível sustentável de aviação por ano",
+  "link": "https://clickpetroleoegas.com.br/empresa-japonesa-vai-transformar-antiga-refinaria-de-petroleo-em-fabrica-para-produzir-400-mi-de-litros-de-combustivel-sustentavel-de-aviacao-por-ano-rpc95/",
+  "date": "Sun, 13 Dec 2026 14:36:43 +0000",
+  "desc": "Fábrica ocupará antiga refinaria desativada em Wakayama, vai processar óleo de cozinha usado e gorduras animais para abastecer aeroportos japoneses e estreia te",
+  "src": "ClickPetróleoeGás",
+  "reg": "BR",
+  "translated": false
+ },
+ {
+  "title": "PUBLICADO O EDITAL DA SEGUNDA EDIÇÃO DO PROGRAMA DE EMPREENDEDORISMO NAVE",
+  "link": "https://petronoticias.com.br/anp-publica-edital-da-segunda-edicao-do-programa-de-empreendedorismo-nave/",
+  "date": "Sun, 13 Dec 2026 14:00:15 +0000",
+  "desc": "A Agência Nacional do Petróleo (ANP) publicou o edital da segunda edição do NAVE-ANP, seu Programa de Empreendedorismo. O prazo para inscrições termina em 29 de",
+  "src": "Petronotícias",
+  "reg": "BR",
+  "translated": false
+ },
+ {
+  "title": "ANP LANÇA PLATAFORMA PARA EMISSÃO DE CERTIFICADOS DE ORIGEM DO BIOMETANO",
+  "link": "https://petronoticias.com.br/anp-lanca-plataforma-para-emissao-de-certificados-de-origem-do-biometano/",
+  "date": "Sun, 13 Dec 2026 07:00:14 +0000",
+  "desc": "A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) lançou nesta semana a Plataforma CGOB, sistema que viabiliza a emissão dos Certificados de G",
+  "src": "Petronotícias",
+  "reg": "BR",
+  "translated": false
+ },
+ {
   "title": "RS: Sobreviventes de naufrágio improvisaram jangada com botijões de gás",
   "link": "https://www.cnnbrasil.com.br/nacional/sul/rs/rs-sobreviventes-de-naufragio-improvisaram-jangada-com-botijoes-de-gas/",
   "date": "Sat, 12 Dec 2026 23:54:50 +0000",
@@ -17906,96 +17996,6 @@
   "date": "Thu, 01 Oct 2026 08:40:04 GMT",
   "desc": "Boskalis has secured what the company calls a “sizeable” contract to transport and install the inter-array cables for the first phase of the 2 GW...",
   "src": "Offshore Energy",
-  "reg": "INT",
-  "translated": true
- },
- {
-  "title": "Exportadores de combustível da China cancelam algumas cargas",
-  "link": "https://www.rigzone.com/news/wire/china_fuel_exporters_cancel_some_cargoes-01-oct-2026-184744-article/?rss=true",
-  "date": "Thu, 01 Oct 2026 08:39:58 GMT",
-  "desc": "Chinese fuel exporters have canceled some oil-product cargoes slated for export in October, as Asia's top consumer prioritizes domestic supply during an extende",
-  "src": "Rigzone",
-  "reg": "INT",
-  "translated": true
- },
- {
-  "title": "Paquistão avalia importações diretas de GNL para usinas de energia para aliviar crise energética",
-  "link": "https://oilprice.com/Latest-Energy-News/World-News/Pakistan-Weighs-Direct-LNG-Imports-for-Power-Plants-to-Ease-Energy-Crisis.html",
-  "date": "Thu, 01 Oct 2026 03:00:00 -0500",
-  "desc": "Pakistan’s government is considering allowing power plants and private firms to directly import LNG procured on the spot market as the country has been struggli",
-  "src": "OilPrice",
-  "reg": "INT",
-  "translated": true
- },
- {
-  "title": "Projeto de transporte e armazenamento de CO2 da Noruega obtém segundo cliente sueco",
-  "link": "https://offshore-energy.biz/2026/10/01/norways-co2-transport-and-storage-project-gets-second-swedish-customer",
-  "date": "Thu, 01 Oct 2026 07:53:32 GMT",
-  "desc": "Northern Lights, a joint venture (JV) encompassing Equinor, Shell and TotalEnergies, has signed an agreement with Öresundskraft Kraft & Värme,...",
-  "src": "Offshore Energy",
-  "reg": "INT",
-  "translated": true
- },
- {
-  "title": "Trump admite que proibição de exportação de diesel nos EUA pode aumentar os preços da gasolina",
-  "link": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Admits-Diesel-US-Export-Ban-Could-Raise-Gasoline-Prices.html",
-  "date": "Thu, 01 Oct 2026 02:00:00 -0500",
-  "desc": "A potential ban on U.S. diesel exports could have “a negative impact on gasoline,” U.S. President Donald Trump said late on Wednesday, although he didn’t rule o",
-  "src": "OilPrice",
-  "reg": "INT",
-  "translated": true
- },
- {
-  "title": "Brent cai para US$ 96 com a recuperação dos fluxos de petróleo do Golfo",
-  "link": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tumbles-to-96-as-Gulf-Oil-Flows-Bounce-Back.html",
-  "date": "Thu, 01 Oct 2026 00:17:00 -0500",
-  "desc": "Crude oil prices moved markedly lower on Wednesday and stayed there earlier today, after booking a solid jump for September. The decline came in response to rep",
-  "src": "OilPrice",
-  "reg": "INT",
-  "translated": true
- },
- {
-  "title": "O desaparecimento do petróleo no Irão está a tornar-se um problema de todos",
-  "link": "https://oilprice.com/Energy/Crude-Oil/Irans-Disappearing-Oil-Is-Becoming-Everyones-Problem.html",
-  "date": "Wed, 30 Sep 2026 19:00:00 -0500",
-  "desc": "Iranian oil is disappearing from the market just as its biggest buyer returns for more. China’s recovering crude demand is colliding with the loss of a supplier",
-  "src": "OilPrice",
-  "reg": "INT",
-  "translated": true
- },
- {
-  "title": "A COPA ENERGIA APROVEITA AS MÚSICAS JOÃO GOMES PARA UNIR O NOME DE SEUS PRODUTOS À FAMA NACIONAL DO CANTOR",
-  "link": "https://petronoticias.com.br/a-copa-energia-aproveita-as-musicas-joao-gomes-para-unir-o-nome-de-seus-produtos-a-fama-nacional-do-cantor/",
-  "date": "Wed, 30 Sep 2026 23:00:42 +0000",
-  "desc": "A Copa Energia, líder no mercado brasileiro de GLP e com atuação em GNC, GNL e biometano, está aproveitando o destaque nacional do cantor João Gomes para ser o ",
-  "src": "Petronotícias",
-  "reg": "BR",
-  "translated": false
- },
- {
-  "title": "Forças de crise de gás da UE repensam as regras do metano",
-  "link": "https://oilprice.com/Energy/Natural-Gas/EU-Gas-Crunch-Forces-Rethink-of-Methane-Rules.html",
-  "date": "Wed, 30 Sep 2026 18:00:00 -0500",
-  "desc": "The European Commission has signaled it would delay the entry into effect of its controversial methane regulation amid a persistent gas crunch resulting from th",
-  "src": "OilPrice",
-  "reg": "INT",
-  "translated": true
- },
- {
-  "title": "BRAVA ENERGIA INICIA PRODUÇÃO DE NOVO POÇO NO CAMPO DE PAPA-TERRA",
-  "link": "https://petronoticias.com.br/brava-energia-inicia-producao-de-novo-poco-no-campo-de-papa-terra/",
-  "date": "Wed, 30 Sep 2026 22:00:17 +0000",
-  "desc": "A Brava Energia iniciou a produção do poço PPT-52, no campo de Papa-Terra, após receber autorização do Instituto Brasileiro do Meio Ambiente e dos Recursos Natu",
-  "src": "Petronotícias",
-  "reg": "BR",
-  "translated": false
- },
- {
-  "title": "O renascimento do petróleo na Venezuela acelera à medida que as empresas estrangeiras regressam",
-  "link": "https://oilprice.com/Energy/Energy-General/Venezuelas-Oil-Revival-Accelerates-as-Foreign-Companies-Return.html",
-  "date": "Wed, 30 Sep 2026 17:00:00 -0500",
-  "desc": "Hundreds of oil executives have flocked to Venezuela’s capital city of Caracas this week for the first major industry event in the country in decades. The Venez",
-  "src": "OilPrice",
   "reg": "INT",
   "translated": true
  }
