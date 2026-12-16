@@ -1,76 +1,76 @@
 {
- "updated": "2026-12-16T04:33:28.205Z",
+ "updated": "2026-12-16T19:40:25.228Z",
  "items": [
   {
-   "title": "iSEE levanta capital inicial de € 11 milhões para construir satélites de guarda-costas liderados por radar",
-   "link": "https://payloadspace.com/isee-raises-e11m-seed-to-build-radar-led-bodyguard-satellites/",
-   "date": "Wed, 16 Dec 2026 03:48:06 +0000",
-   "desc": "Impact Space Expedition and Exploration raised €11M ($11.9M) for its space-situational-and-domain-awareness tech in a seed round announced Tuesday. The post iSE",
-   "src": "Payload",
+   "title": "MVPCU: a unidade de condicionamento de energia centralizada revolucionária",
+   "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
+   "date": "Wed, 16 Dec 2026 19:02:39 +0000",
+   "desc": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications plat",
+   "src": "SpaceNews",
    "translated": true
   },
   {
-   "title": "Construindo nos Extremos: Fabricação para uma Nova Era de Voos Espaciais",
-   "link": "https://payloadspace.com/building-at-the-extremes-manufacturing-for-a-new-era-of-spaceflight/",
-   "date": "Tue, 15 Dec 2026 22:18:49 +0000",
-   "desc": "The growth of the space industry is reshaping its manufacturing base. As launch cadence and satellite production volumes rise, manufacturers must scale producti",
-   "src": "Payload",
-   "translated": true
-  },
-  {
-   "title": "Problemas de IA da Wikipedia: a demanda por hardware triplica os custos, enquanto a destruição sobrecarrega os servidores",
-   "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-   "date": "Tue, 15 Dec 2026 18:49:20 +0000",
-   "desc": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+   "title": "A Rússia atraiu estrangeiros para lutar na Ucrânia usando ferramentas de IA do Vale do Silício",
+   "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+   "date": "Wed, 16 Dec 2026 18:47:34 +0000",
+   "desc": "US tech firms found Russian recruiters using their AI and social media tools.",
    "src": "Ars Technica",
    "translated": true
   },
   {
-   "title": "Google anuncia Lyria 4 music AI com mais “controle criativo”",
-   "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-   "date": "Tue, 15 Dec 2026 18:00:31 +0000",
-   "desc": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+   "title": "A postura dura do Google em relação à pesquisa de IA nas escolas custou apenas US$ 1 bilhão",
+   "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+   "date": "Wed, 16 Dec 2026 17:49:10 +0000",
+   "desc": "FTC gets Google to cave to parents’ demands on AI search in schools.",
    "src": "Ars Technica",
    "translated": true
   },
   {
-   "title": "2026 encerrado: política espacial",
-   "link": "https://payloadspace.com/2026-wrapped-space-policy/",
-   "date": "Tue, 15 Dec 2026 17:10:26 +0000",
-   "desc": "From a new NASA moonshot to conflict in orbit to first-of-their-kind regulatory approvals, it’s been a big year for space policy. The post 2026 Wrapped: Space P",
+   "title": "A Noruega parou de financiar estações de caminhões de hidrogênio. Ainda está apoiando navios de hidrogênio.",
+   "link": "https://cleantechnica.com/2026/12/16/norway-hydrogen-truck-stations-enova-ships/",
+   "date": "Wed, 16 Dec 2026 17:07:46 +0000",
+   "desc": "Norway offered Vireon more than €10 million to build four hydrogen truck refuelling stations on the routes between Oslo and Trondheim. The company announced the",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "Fazendas solares instantâneas estão chegando em busca de seus combustíveis fósseis (basta adicionar robôs)",
+   "link": "https://cleantechnica.com/2026/12/16/ai-robots-solar-farms-fast-construction-worker-safety/",
+   "date": "Wed, 16 Dec 2026 16:36:19 +0000",
+   "desc": "AI-enabled robots are building solar farms faster than ever before, signaling that the US solar industry will continue to outpace other energy resources for new",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "Seagate Space e LEAP fazem parceria para expandir capacidades de lançamento offshore",
+   "link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
+   "date": "Wed, 16 Dec 2026 15:00:00 +0000",
+   "desc": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities,",
+   "src": "SpaceNews",
+   "translated": true
+  },
+  {
+   "title": "Skynopy e Airbus fazem parceria para expandir rede terrestre",
+   "link": "https://payloadspace.com/skynopy-and-airbus-partner-to-expand-ground-network/",
+   "date": "Wed, 16 Dec 2026 13:00:00 +0000",
+   "desc": "The number of satellites in orbit is expected to balloon in the coming years, and the ground networks managing the connections to these fleets are growing to ke",
    "src": "Payload",
    "translated": true
   },
   {
-   "title": "O mercado de lançamento de satélites está falido – como podemos consertar isso?",
-   "link": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
-   "date": "Tue, 15 Dec 2026 14:55:42 +0000",
-   "desc": "Despite a glut of satellites, no one is ready to step in for SpaceX.",
+   "title": "VinEnergo inicia projeto solar de 126 MWp nas Filipinas",
+   "link": "https://cleantechnica.com/2026/12/16/vinenergo-breaks-ground-on-126-mwp-solar-project-in-the-philippines/",
+   "date": "Wed, 16 Dec 2026 12:49:54 +0000",
+   "desc": "SAGAY CITY, Philippines — Vietnamese energy developer VinEnergo broke ground Nov. 27 on a 126-megawatt-peak solar power plant in Sagay City, Negros Occidental, ",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "ChatGPT ajudou um homem a lutar contra o Airbnb. Mas o uso da IA ​​pode custar-lhe caro.",
+   "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+   "date": "Wed, 16 Dec 2026 12:15:53 +0000",
+   "desc": "Kansas man fighting Airbnb faces sanctions over his AI use.",
    "src": "Ars Technica",
-   "translated": true
-  },
-  {
-   "title": "Rivian está se aproximando da autonomia melhor do que Tesla?",
-   "link": "https://cleantechnica.com/2026/12/14/is-rivian-approaching-autonomy-better-than-tesla-is/",
-   "date": "Tue, 15 Dec 2026 04:35:57 +0000",
-   "desc": "Following Rivian AI Day 2026 as well as recent Tesla advancements in &#8220;Full Self Driving,&#8221; there are some questions about how good Rivian's Point-to-",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "7 fatos solares que todo novo legislador precisa saber",
-   "link": "https://cleantechnica.com/2026/12/14/7-solar-facts-every-new-policymaker-needs-to-know/",
-   "date": "Tue, 15 Dec 2026 02:14:04 +0000",
-   "desc": "The 2026 midterm elections brought a wave of new state and federal lawmakers who campaigned specifically on addressing the rising cost of electricity. The candi",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "O EV mais louco do mundo está de volta e é mais EV do que nunca",
-   "link": "https://cleantechnica.com/2026/12/14/evs-electric-float-rose-parade-football-california/",
-   "date": "Tue, 15 Dec 2026 01:38:51 +0000",
-   "desc": "EVeryone is EVited!\" is the only all-electric float in the 2027 Tournament of Roses Parade, a labor of love by volunteers with the LCFTRA community organization",
-   "src": "CleanTechnica",
    "translated": true
   }
  ]
