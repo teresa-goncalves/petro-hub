@@ -1,5 +1,59 @@
 [
  {
+  "title": "A GASHUB MOSTRA EFICIÊNCIA E PASSA DE 1 BILHÃO DE M³ DE GÁS NATURAL JÁ OFERTADOS EM SUA PLATAFORMA",
+  "link": "https://petronoticias.com.br/a-gashub-mostra-eficiencia-e-passa-de-1-bilhao-de-m%c2%b3-de-gas-natural-ja-ofertados-em-sua-plataforma/",
+  "date": "Thu, 17 Dec 2026 20:00:45 +0000",
+  "desc": "A GasHub, ambiente eletrônico neutro de negociação de gás natural no mercado livre brasileiro, ultrapassou a marca de 1 bilhão de m³ de gás natural ofertados em",
+  "src": "Petronotícias",
+  "reg": "BR",
+  "translated": false
+ },
+ {
+  "title": "As refinarias da Rússia funcionam com metade da capacidade à medida que a escassez de combustível aumenta",
+  "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Refineries-Run-at-Half-Capacity-as-Fuel-Shortages-Deepen.html",
+  "date": "Thu, 17 Dec 2026 14:00:00 -0600",
+  "desc": "Russian refineries are still processing crude at roughly half their nominal capacity in December, with as many as 10 major facilities shut down following Ukrain",
+  "src": "OilPrice",
+  "reg": "INT",
+  "translated": true
+ },
+ {
+  "title": "PARCELAS DA UNIÃO NA PRODUÇÃO DE PETRÓLEO E NA EXPORTAÇÃO DE GÁS NATURAL ATINGEM RECORDES EM OUTUBRO",
+  "link": "https://petronoticias.com.br/parcelas-da-uniao-na-producao-de-petroleo-e-na-exportacao-de-gas-natural-atingem-recordes-em-outubro/",
+  "date": "Thu, 17 Dec 2026 19:00:26 +0000",
+  "desc": "A participação da União na exportação de gás natural dos Contratos de Partilha de Produção (CPPs) e dos Acordos de Individualização da Produção (AIPs) chegou a ",
+  "src": "Petronotícias",
+  "reg": "BR",
+  "translated": false
+ },
+ {
+  "title": "Petroleiro sancionado sai de Hormuz com transponders ligados",
+  "link": "https://www.rigzone.com/news/wire/sanctioned_tanker_exits_hormuz_with_transponders_switched_on-17-dec-2026-185344-article/?rss=true",
+  "date": "Thu, 17 Dec 2026 16:28:01 GMT",
+  "desc": "A U.S.-sanctioned oil tanker sailed through the Strait of Hormuz with its transponders switched on this week.",
+  "src": "Rigzone",
+  "reg": "INT",
+  "translated": true
+ },
+ {
+  "title": "Woodside e Aboriginal Corporation assinam acordo de benefícios",
+  "link": "https://www.rigzone.com/news/woodside_aboriginal_corporation_sign_benefits_agreement-17-dec-2026-185341-article/?rss=true",
+  "date": "Thu, 17 Dec 2026 15:25:47 GMT",
+  "desc": "'The agreement provides for production-linked economic benefit payments associated with activities at the Pluto LNG project site'.",
+  "src": "Rigzone",
+  "reg": "INT",
+  "translated": true
+ },
+ {
+  "title": "Chefe de marketing de petróleo do Iraque sai",
+  "link": "https://www.rigzone.com/news/wire/iraq_oil_marketing_chief_leaves-17-dec-2026-185340-article/?rss=true",
+  "date": "Thu, 17 Dec 2026 15:22:02 GMT",
+  "desc": "A two-decade veteran of SOMO, Nazar was elevated to the top position in February 2025 by former Prime Minister Mohammed Shia Al-Sudani.",
+  "src": "Rigzone",
+  "reg": "INT",
+  "translated": true
+ },
+ {
   "title": "ANP aprova estudos de quatro blocos no pré-sal brasileiro com volume estimado de 17,3 bilhões de barris de óleo equivalente",
   "link": "https://clickpetroleoegas.com.br/anp-aprova-estudos-de-quatro-blocos-no-pre-sal-brasileiro-com-volume-estimado-de-173-bilhoes-de-barris-de-oleo-equivalente-ama01/",
   "date": "Thu, 17 Dec 2026 15:12:55 +0000",
@@ -9,22 +63,22 @@
   "translated": false
  },
  {
-  "title": "EU Gas Bills Could Hit a Record High in 2027, IEEFA Says",
+  "title": "As contas de gás da UE podem atingir um recorde em 2027, afirma a IEEFA",
   "link": "https://oilprice.com/Latest-Energy-News/World-News/EU-Gas-Bills-Could-Hit-a-Record-High-in-2027-IEEFA-Says.html",
   "date": "Thu, 17 Dec 2026 08:30:00 -0600",
   "desc": "Households in the European Union have not yet felt the full extent of this year’s spike in wholesale gas prices due to the Iran war. The shock could come in 202",
   "src": "OilPrice",
   "reg": "INT",
-  "translated": false
+  "translated": true
  },
  {
-  "title": "OneSubsea to Supply Umbilicals for Longtail",
+  "title": "OneSubsea fornecerá umbilicais para Longtail",
   "link": "https://www.rigzone.com/news/onesubsea_to_supply_umbilicals_for_longtail-17-dec-2026-185339-article/?rss=true",
   "date": "Thu, 17 Dec 2026 14:21:07 GMT",
   "desc": "The OneSubsea joint venture won a sixth consecutive contract to deliver umbilical systems for the ExxonMobil-led Stabroek block offshore Guyana.",
   "src": "Rigzone",
   "reg": "INT",
-  "translated": false
+  "translated": true
  },
  {
   "title": "AIE corta previsão de oferta mundial de petróleo para 2027 e sobra menor no mercado afeta preço e royalties no Brasil",
@@ -45,13 +99,13 @@
   "translated": false
  },
  {
-  "title": "Papua LNG Reaches FID",
+  "title": "Papua GNL alcança FID",
   "link": "https://www.rigzone.com/news/papua_lng_reaches_fid-17-dec-2026-185338-article/?rss=true",
   "date": "Thu, 17 Dec 2026 13:42:09 GMT",
   "desc": "ExxonMobil and its partners made a Final Investment Decision to proceed with the development of Papua LNG, with a capacity of six million metric tons per annum.",
   "src": "Rigzone",
   "reg": "INT",
-  "translated": false
+  "translated": true
  },
  {
   "title": "ANP libera autorizações provisórias para postos de biometano e gás natural de frotas e clientes empresariais",
@@ -63,13 +117,13 @@
   "translated": false
  },
  {
-  "title": "European Gas Prices Rebound as Storage Levels Dip to 56%",
+  "title": "Os preços do gás na Europa recuperam à medida que os níveis de armazenamento caem para 56%",
   "link": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Rebound-as-Storage-Levels-Dip-to-56.html",
   "date": "Thu, 17 Dec 2026 07:30:00 -0600",
   "desc": "Europe’s benchmark natural gas prices rose early on Thursday for the first time in days, amid a second day of a rally in oil prices and continuously falling lev",
   "src": "OilPrice",
   "reg": "INT",
-  "translated": false
+  "translated": true
  },
  {
   "title": "Brasil está 15,5% mais eficiente no uso de energia do que em 2005, mostra Atlas da EPE",
@@ -81,76 +135,76 @@
   "translated": false
  },
  {
-  "title": "Was Landman Right About 'Perfect' Oil Price?",
+  "title": "Landman estava certo sobre o preço “perfeito” do petróleo?",
   "link": "https://www.rigzone.com/news/was_landman_right_about_perfect_oil_price-17-dec-2026-185337-article/?rss=true",
   "date": "Thu, 17 Dec 2026 12:47:45 GMT",
   "desc": "'You want oil to live above $60 but below $90', Tommy Norris, played by Billy Bob Thornton, said in one episode in the first series of Landman.",
   "src": "Rigzone",
   "reg": "INT",
-  "translated": false
+  "translated": true
  },
  {
-  "title": "Recovering Refinery Throughput to Boost Brent Demand",
+  "title": "Recuperando o rendimento da refinaria para impulsionar a demanda por Brent",
   "link": "https://www.rigzone.com/news/recovering_refinery_throughput_to_boost_brent_demand-17-dec-2026-185336-article/?rss=true",
   "date": "Thu, 17 Dec 2026 11:27:25 GMT",
   "desc": "Analysts at BMI, a unit of Fitch Solutions, revealed that they expect the Brent demand outlook to 'strengthen' into early 2027, 'supported by recovering global ",
   "src": "Rigzone",
   "reg": "INT",
-  "translated": false
+  "translated": true
  },
  {
-  "title": "Iraq Inks Preliminary Terms for Major Fields with Chevron, ExxonMobil",
+  "title": "Iraque assina termos preliminares para campos importantes com Chevron e ExxonMobil",
   "link": "https://www.rigzone.com/news/iraq_inks_preliminary_terms_for_major_fields_with_chevron_exxonmobil-17-dec-2026-185335-article/?rss=true",
   "date": "Thu, 17 Dec 2026 11:08:14 GMT",
   "desc": "Iraqi state-owned oil companies agreed preliminary terms to develop three southern oilfields with Chevron and ExxonMobil, with no financial details disclosed.",
   "src": "Rigzone",
   "reg": "INT",
-  "translated": false
+  "translated": true
  },
  {
-  "title": "China’s Carbon Emissions Set for First Drop in a Decade as Oil Demand Slumps",
+  "title": "Emissões de carbono da China devem cair pela primeira vez em uma década com queda na demanda por petróleo",
   "link": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Carbon-Emissions-Set-for-First-Drop-in-a-Decade-as-Oil-Demand-Slumps.html",
   "date": "Thu, 17 Dec 2026 05:00:00 -0600",
   "desc": "China’s emissions are expected to drop this year for the first time in a decade, as oil consumption slumps and a surge in renewables offsets a slight increase i",
   "src": "OilPrice",
   "reg": "INT",
-  "translated": false
+  "translated": true
  },
  {
-  "title": "Soaring LNG Prices Push Global Coal Demand Toward Another Record High",
+  "title": "A alta dos preços do GNL empurra a demanda global de carvão para outro recorde",
   "link": "https://oilprice.com/Latest-Energy-News/World-News/Soaring-LNG-Prices-Push-Global-Coal-Demand-Toward-Another-Record-High.html",
   "date": "Thu, 17 Dec 2026 03:45:00 -0600",
   "desc": "Spiking LNG prices amid the Middle East conflict are boosting global coal demand toward another record high this year, the International Energy Agency (IEA) sai",
   "src": "OilPrice",
   "reg": "INT",
-  "translated": false
+  "translated": true
  },
  {
-  "title": "U.S. LNG Attracts Another Japanese Energy Giant",
+  "title": "GNL dos EUA atrai outro gigante energético japonês",
   "link": "https://oilprice.com/Latest-Energy-News/World-News/US-LNG-Attracts-Another-Japanese-Energy-Giant.html",
   "date": "Thu, 17 Dec 2026 02:30:00 -0600",
   "desc": "Japanese oil trading major Idemitsu is interested in expanding its presence in liquefied natural gas in the United States, seeing the commodity as a long-term g",
   "src": "OilPrice",
   "reg": "INT",
-  "translated": false
+  "translated": true
  },
  {
-  "title": "Mideast Oil Flows Show Resilience amid Rising Attacks",
+  "title": "Fluxos de petróleo no Oriente Médio mostram resiliência em meio a ataques crescentes",
   "link": "https://www.rigzone.com/news/wire/mideast_oil_flows_show_resilience_amid_rising_attacks-17-dec-2026-185334-article/?rss=true",
   "date": "Thu, 17 Dec 2026 07:34:13 GMT",
   "desc": "Data show that Middle East oil shipments continue to be at or close to pre-war levels in recent weeks, a sign of the determination of countries in the region to",
   "src": "Rigzone",
   "reg": "INT",
-  "translated": false
+  "translated": true
  },
  {
-  "title": "India’s Reliance Joins $7.5 Billion Oil Project in Venezuela",
+  "title": "Reliance da Índia se junta a projeto petrolífero de US$ 7,5 bilhões na Venezuela",
   "link": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Reliance-Joins-75-Billion-Oil-Project-in-Venezuela.html",
   "date": "Thu, 17 Dec 2026 01:30:00 -0600",
   "desc": "India’s Reliance has joined ONGC, Spanish Repsol and Venezuela’s PDVSA in a large-scale oil project in the Orinoco Belt. The Petrocarabobo project, which spans ",
   "src": "OilPrice",
   "reg": "INT",
-  "translated": false
+  "translated": true
  },
  {
   "title": "SINDIGÁS VÊ 2027 COMO ANO CRUCIAL PARA AMPLIAR AS CONDIÇÕES PARA NOVOS INVESTIMENTOS DO SETOR DE GLP",
@@ -162,12 +216,21 @@
   "translated": false
  },
  {
-  "title": "Oil Prices Rise as Tanker Attacks Overshadow Glut Fears",
+  "title": "Preços do petróleo sobem à medida que ataques a petroleiros ofuscam temores de excesso",
   "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Tanker-Attacks-Overshadow-Glut-Fears.html",
   "date": "Wed, 16 Dec 2026 23:40:00 -0600",
   "desc": "Crude oil prices moved higher today, extending gains made earlier this week as the now-daily reports of tanker attacks in the Persian Gulf caught the attention ",
   "src": "OilPrice",
   "reg": "INT",
+  "translated": true
+ },
+ {
+  "title": "A DIFERENÇA DE ATUAÇÕES E PREÇOS DO ETANOL DE MILHO E DE CANA NOS SEMESTRES MARCOU O MERCADO DE BIOCOMBUSTÍVEIS NO BRASIL",
+  "link": "https://petronoticias.com.br/a-diferenca-de-atuacoes-e-precos-do-etanol-de-milho-e-de-cana-nos-semestres-marcou-o-mercado-de-biocombustiveis-no-brasil/",
+  "date": "Thu, 17 Dec 2026 04:00:16 +0000",
+  "desc": "O mercado brasileiro de etanol encerra 2026 em um cenário bastante diferente daquele projetado no início da safra. Se, entre março e abril, as preocupações do s",
+  "src": "Petronotícias",
+  "reg": "BR",
   "translated": false
  },
  {
@@ -180,22 +243,13 @@
   "translated": false
  },
  {
-  "title": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%",
-  "link": "https://oilprice.com/Energy/Crude-Oil/Doubling-Oil-Exports-Could-Add-837000-Jobs-and-Boost-Canadas-GDP-by-73.html",
-  "date": "Wed, 16 Dec 2026 19:00:00 -0600",
-  "desc": "Canada’s growing crude oil production and exports, the expanding foothold on Asian markets, and the new federally backed 1-million-barrels-per-day pipeline to t",
-  "src": "OilPrice",
-  "reg": "INT",
-  "translated": false
- },
- {
-  "title": "Why China’s $4bn Push Into the World’s Largest Gas Field Isn’t Paying Off",
+  "title": "Por que a investida de US$ 4 bilhões da China no maior campo de gás do mundo não está compensando",
   "link": "https://oilprice.com/Energy/Natural-Gas/Why-Chinas-4bn-Push-Into-the-Worlds-Largest-Gas-Field-Isnt-Paying-Off.html",
   "date": "Wed, 16 Dec 2026 18:00:00 -0600",
   "desc": "Given Qatar’s status as a ‘Major Non-NATO Ally’, news last week that China’s Offshore Oil Engineering Company (COOEC) has started construction of two offshore c",
   "src": "OilPrice",
   "reg": "INT",
-  "translated": false
+  "translated": true
  },
  {
   "title": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
@@ -207,13 +261,13 @@
   "translated": false
  },
  {
-  "title": "Oil Glut Forecasts Face a Major Wild Card in 2027",
+  "title": "As previsões de excesso de petróleo enfrentam um grande imprevisto em 2027",
   "link": "https://oilprice.com/Energy/Crude-Oil/Oil-Glut-Forecasts-Face-a-Major-Wild-Card-in-2027.html",
   "date": "Wed, 16 Dec 2026 17:00:00 -0600",
   "desc": "The story about oil supply exceeding demand in 2027 has been gathering momentum. And now, it seems that everyone expects this oversupply—and the resulting price",
   "src": "OilPrice",
   "reg": "INT",
-  "translated": false
+  "translated": true
  },
  {
   "title": "ANP APROVA ESTUDOS DE QUATRO BLOCOS EXPLORATÓRIOS NA BACIA DE CAMPOS, COM POTENCIAL DE 17,3 BILHÕES DE BARRIS",
@@ -225,22 +279,22 @@
   "translated": false
  },
  {
-  "title": "Oil Rises on Oversold Signals and Supply Risk",
+  "title": "Petróleo sobe com sinais de sobrevenda e risco de abastecimento",
   "link": "https://www.rigzone.com/news/wire/oil_rises_on_oversold_signals_and_supply_risk-16-dec-2026-185333-article/?rss=true",
   "date": "Wed, 16 Dec 2026 20:43:12 GMT",
   "desc": "Oil rebounded as technical indicators signaled oversold conditions and escalating Middle East hostilities threatened supply flows.",
   "src": "Rigzone",
   "reg": "INT",
-  "translated": false
+  "translated": true
  },
  {
-  "title": "Oman Pitches AI Investors Cheap Power Outside Hormuz",
+  "title": "Omã oferece energia barata aos investidores em IA fora de Hormuz",
   "link": "https://oilprice.com/Energy/Natural-Gas/Oman-Pitches-AI-Investors-Cheap-Power-Outside-Hormuz.html",
   "date": "Wed, 16 Dec 2026 14:00:00 -0600",
   "desc": "Oman is betting that sun, wind and a coastline outside the Strait of Hormuz can do for its economy what oil did. Omantel's $1.5 billion data centre in Salalah, ",
   "src": "OilPrice",
   "reg": "INT",
-  "translated": false
+  "translated": true
  },
  {
   "title": "TechnipFMC busca engenheiro para apoiar poços submarinos a partir de terra",
@@ -17941,60 +17995,6 @@
   "link": "https://clickpetroleoegas.com.br/petrobras-p-80-deixa-singapura-com-345-metros-mais-de-100-mil-toneladas-e-capacidade-de-12-milhoes-de-m-de-gas-por-dia-rumo-a-buzios-mhbb01/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=petrobras-p-80-deixa-singapura-com-345-metros-mais-de-100-mil-toneladas-e-capacidade-de-12-milhoes-de-m-de-gas-por-dia-rumo-a-buzios-mhbb01",
   "date": "Sun, 04 Oct 2026 17:18:47 +0000",
   "desc": "A P-80 é a primeira das seis plataformas gigantes da Petrobras a sair do estaleiro, e 2027 continua sendo só a previsão para a produção começar. A plataforma P-",
-  "src": "ClickPetróleoeGás",
-  "reg": "BR",
-  "translated": false
- },
- {
-  "title": "Uniper e Biotrend planejam produzir biogás em Turquia para a Europa",
-  "link": "https://www.rigzone.com/news/uniper_biotrend_plan_to_produce_biogas_in_turkiye_for_europe-04-oct-2026-184764-article/?rss=true",
-  "date": "Sun, 04 Oct 2026 11:00:00 GMT",
-  "desc": "'The cooperation with Biotrend could open up a new source of renewable gas for European markets while further diversifying Uniper's portfolio'.",
-  "src": "Rigzone",
-  "reg": "INT",
-  "translated": true
- },
- {
-  "title": "Biometano tenta entrar de vez na rede de gás brasileira enquanto ANP redesenha tarifas e acesso à infraestrutura para 2027",
-  "link": "https://clickpetroleoegas.com.br/biometano-tenta-entrar-de-vez-na-rede-de-gas-brasileira-enquanto-anp-redesenha-tarifas-e-acesso-a-infraestrutura-para-2027-fpsv/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=biometano-tenta-entrar-de-vez-na-rede-de-gas-brasileira-enquanto-anp-redesenha-tarifas-e-acesso-a-infraestrutura-para-2027-fpsv",
-  "date": "Sun, 04 Oct 2026 03:05:02 +0000",
-  "desc": "Agência definiu em 2 de outubro a base regulatória de ativos de cinco transportadoras de gás; medida trata diretamente do gás natural, mas pode afetar o ambient",
-  "src": "ClickPetróleoeGás",
-  "reg": "BR",
-  "translated": false
- },
- {
-  "title": "Biogás e biometano atraem R$ 2,36 bilhões em financiamento no Brasil, e 79% de todo o dinheiro contratado desde 2015 chegou apenas nos últimos três anos",
-  "link": "https://clickpetroleoegas.com.br/biogas-e-biometano-atraem-r-236-bilhoes-em-financiamento-no-brasil-e-79-de-todo-o-dinheiro-contratado-desde-2015-chegou-apenas-nos-ultimos-tres-anos-fpsv/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=biogas-e-biometano-atraem-r-236-bilhoes-em-financiamento-no-brasil-e-79-de-todo-o-dinheiro-contratado-desde-2015-chegou-apenas-nos-ultimos-tres-anos-fpsv",
-  "date": "Sun, 04 Oct 2026 03:03:48 +0000",
-  "desc": "BNDES e debêntures incentivadas colocam capital de longo prazo em novos projetos, enquanto Lei do Combustível do Futuro, mercado de gás e certificados de origem",
-  "src": "ClickPetróleoeGás",
-  "reg": "BR",
-  "translated": false
- },
- {
-  "title": "Etanol sobe 3,26% no Sudeste e chega a R$ 4,12 por litro, mas São Paulo mantém o combustível renovável abaixo de R$ 4 enquanto gasolina avança para R$ 6,58",
-  "link": "https://clickpetroleoegas.com.br/etanol-sobe-326-no-sudeste-e-chega-a-r-412-por-litro-mas-sao-paulo-mantem-o-combustivel-renovavel-abaixo-de-r-4-enquanto-gasolina-avanca-para-r-658-fpsv/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=etanol-sobe-326-no-sudeste-e-chega-a-r-412-por-litro-mas-sao-paulo-mantem-o-combustivel-renovavel-abaixo-de-r-4-enquanto-gasolina-avanca-para-r-658-fpsv",
-  "date": "Sun, 04 Oct 2026 03:00:22 +0000",
-  "desc": "Levantamento do IPTL mostra que o biocombustível ficou mais caro em setembro, mas ainda preservou a menor média regional do país; em São Paulo, o litro fechou a",
-  "src": "ClickPetróleoeGás",
-  "reg": "BR",
-  "translated": false
- },
- {
-  "title": "R$ 60 bilhões, duas plataformas e 32 poços: megaprojeto da Petrobras avança em Sergipe, mas gasoduto bilionário fica em espera",
-  "link": "https://clickpetroleoegas.com.br/r-60-bilhoes-duas-plataformas-e-32-pocos-megaprojeto-da-petrobras-avanca-em-sergipe-mas-gasoduto-bilionario-fica-em-espera-asaf04/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=r-60-bilhoes-duas-plataformas-e-32-pocos-megaprojeto-da-petrobras-avanca-em-sergipe-mas-gasoduto-bilionario-fica-em-espera-asaf04",
-  "date": "Sun, 04 Oct 2026 02:59:15 +0000",
-  "desc": "Dois navios-plataforma, 32 poços e uma nova fronteira de petróleo e gás avançam no Nordeste, enquanto uma infraestrutura decisiva para levar o gás de Sergipe ao",
-  "src": "ClickPetróleoeGás",
-  "reg": "BR",
-  "translated": false
- },
- {
-  "title": "Petrobras avança com projeto gigante no Paraná para processar 5,5 milhões de litros de diesel S-10 por dia",
-  "link": "https://clickpetroleoegas.com.br/petrobras-avanca-com-projeto-gigante-no-parana-para-processar-55-milhoes-de-litros-de-diesel-s-10-por-dia-asaf04/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=petrobras-avanca-com-projeto-gigante-no-parana-para-processar-55-milhoes-de-litros-de-diesel-s-10-por-dia-asaf04",
-  "date": "Sun, 04 Oct 2026 02:34:33 +0000",
-  "desc": "Uma nova etapa está sendo preparada no parque de refino brasileiro, com potencial para ampliar o tratamento de combustíveis e reforçar a modernização industrial",
   "src": "ClickPetróleoeGás",
   "reg": "BR",
   "translated": false
