@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-20T19:28:30.275Z",
+ "updated": "2026-12-20T22:43:03.860Z",
  "quotes": [
   {
    "sym": "BZ=F",
    "name": "Petróleo Brent",
    "group": "commodity",
    "price": 87.8,
-   "changePct": 0.1,
+   "changePct": 0,
    "currency": "USD"
   },
   {
@@ -134,7 +134,7 @@
    "name": "Euro (EUR/BRL)",
    "group": "fx",
    "price": 6.04,
-   "changePct": -0.82,
+   "changePct": -0.76,
    "currency": "BRL"
   }
  ]
