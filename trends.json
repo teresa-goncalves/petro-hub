@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-19T15:13:14.513Z",
+ "updated": "2026-12-20T15:27:20.755Z",
  "items": [
   {
-   "title": "O Japão quer transmitir energia solar da órbita. Já está reduzindo 2,5 TWh na Terra.",
-   "link": "https://cleantechnica.com/2026/12/19/japan-wants-to-beam-solar-power-from-orbit-its-already-curtailing-2-5-twh-on-earth/",
-   "date": "Sat, 19 Dec 2026 14:45:32 +0000",
-   "desc": "Japan is preparing a satellite experiment that may recover milliwatts of solar electricity on the ground. In the first eleven months of 2026, the country also c",
+   "title": "Projeto Zombie Clean Hydrogen sobrevive ao Trump Chopper… Agora vem a parte difícil",
+   "link": "https://cleantechnica.com/2026/12/20/zombie-clean-hydrogen-arches-california-trump-energy-policy/",
+   "date": "Sun, 20 Dec 2026 14:56:05 +0000",
+   "desc": "The $7 billion on-again, off-again Regional Clean Hydrogen Hubs program is on again, with California among the awardees to benefit from the restoration of fundi",
    "src": "CleanTechnica",
    "translated": true
   },
   {
-   "title": "Declaração da indústria solar e de armazenamento sobre a aprovação do projeto de lei agrícola no Senado",
-   "link": "https://cleantechnica.com/2026/12/18/solar-storage-industry-statement-on-senate-passage-of-farm-bill/",
-   "date": "Sat, 19 Dec 2026 03:15:56 +0000",
-   "desc": "Farm, Food, and National Security Act of 2026 Now Heads to President's Desk WASHINGTON D.C. — Following is a statement from Tim Pawlenty, CEO of the Solar Energ",
+   "title": "O piloto geotérmico da Fervo recuperou 70% de sua água. Cape tem como meta mais de 99%.",
+   "link": "https://cleantechnica.com/2026/12/20/fervos-geothermal-pilot-recovered-70-of-its-water-cape-targets-more-than-99/",
+   "date": "Sun, 20 Dec 2026 14:31:51 +0000",
+   "desc": "Fervo Energy's Project Red pilot in Nevada has returned around 70% of the water circulated through its engineered geothermal reservoir. Monthly regulatory recor",
    "src": "CleanTechnica",
    "translated": true
   },
   {
-   "title": "Sim ao Vento: Sierra Club, autoridades eleitas e parceiros comemoram 10 anos de energia eólica offshore americana",
-   "link": "https://cleantechnica.com/2026/12/18/yes-to-wind-sierra-club-elected-officials-partners-celebrate-10-years-of-american-offshore-wind-power/",
-   "date": "Sat, 19 Dec 2026 02:15:09 +0000",
-   "desc": "MYSTIC, Connecticut — Today, environmental organizations, elected officials, and local offshore wind supporters celebrated ten years of offshore wind powering c",
+   "title": "XPENG P7: um EV quase perfeito que os políticos dos EUA não vão deixar você comprar",
+   "link": "https://cleantechnica.com/2026/12/19/xpeng-p7-an-almost-perfect-ev-that-us-politicians-wont-let-you-buy/",
+   "date": "Sun, 20 Dec 2026 03:41:16 +0000",
+   "desc": "At Auto Guangzhou, XPENG announced that the next P7 is coming to Europe. A few days prior, I had a chance to drive it. I had previously driven the P7 in Beijing",
    "src": "CleanTechnica",
    "translated": true
   },
@@ -38,14 +38,6 @@
    "link": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
    "date": "Fri, 18 Dec 2026 17:00:17 +0000",
    "desc": "A biodegradable battery noodle can link up with devices in the digestive tract.",
-   "src": "Ars Technica",
-   "translated": true
-  },
-  {
-   "title": "Gemini Helium está disponível hoje, substituindo o Gemini 4 Hydrogen com um mês de idade",
-   "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-   "date": "Fri, 18 Dec 2026 16:33:45 +0000",
-   "desc": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
    "src": "Ars Technica",
    "translated": true
   },
@@ -71,6 +63,14 @@
    "date": "Fri, 18 Dec 2026 06:33:00 +0000",
    "desc": "ESA ended 2026 by declaring its pending independence from NASA. The post ESA Ends 2026 on a Path to Independence appeared first on Payload.",
    "src": "Payload",
+   "translated": true
+  },
+  {
+   "title": "Moog fornecerá propulsores de cruzeiro para a missão SkyFall Mars da NASA",
+   "link": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
+   "date": "Thu, 17 Dec 2026 15:52:56 +0000",
+   "desc": "East Aurora, NY - Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thr",
+   "src": "SpaceNews",
    "translated": true
   }
  ]
