@@ -1,34 +1,13 @@
 {
- "updated": "2026-12-20T15:16:08.925Z",
+ "updated": "2026-12-21T19:02:42.999Z",
  "source": "https://ll.thespacedevs.com",
  "items": [
   {
-   "d": "20",
-   "mo": "DEZ",
-   "missao": "Falcon 9 · Starlink 15-21",
-   "sub": "SpaceX · Vandenberg, Califórnia (EUA) · 20/12, 17:59 (Brasília) · comunicações",
-   "net": "2026-12-20T20:59:29Z"
-  },
-  {
-   "d": "20",
-   "mo": "DEZ",
-   "missao": "Starship · Starlink 31-3 (Starship Flight 16)",
-   "sub": "SpaceX · Starbase, Texas (EUA) · 20/12, 18:00 (Brasília) · comunicações",
-   "net": "2026-12-20T21:00:00Z"
-  },
-  {
-   "d": "20",
-   "mo": "DEZ",
-   "missao": "Long March 8A · SatNet LEO TBD?",
-   "sub": "CASC · Wenchang (China) · 20/12, 21:40 (Brasília) · comunicações",
-   "net": "2026-12-21T00:40:00Z"
-  },
-  {
    "d": "21",
    "mo": "DEZ",
-   "missao": "Kuaizhou 11 · carga não divulgada",
-   "sub": "ExPace · Jiuquan (China) · 21/12, 15:35 (Brasília)",
-   "net": "2026-12-21T18:35:00Z"
+   "missao": "Starship · Starlink 31-3 (Starship Flight 16)",
+   "sub": "SpaceX · Starbase, Texas (EUA) · 21/12, 18:10 (Brasília) · comunicações",
+   "net": "2026-12-21T21:10:35Z"
   },
   {
    "d": "21",
@@ -38,11 +17,11 @@
    "net": "2026-12-22T00:36:00Z"
   },
   {
-   "d": "21",
+   "d": "22",
    "mo": "DEZ",
    "missao": "Electron · LOX'd & Loaded (LOXSAT 1)",
-   "sub": "Rocket Lab · Mahia (Nova Zelândia) · 21/12, 22:45 (Brasília)",
-   "net": "2026-12-22T01:45:00Z"
+   "sub": "Rocket Lab · Mahia (Nova Zelândia) · 22/12, 22:45 (Brasília)",
+   "net": "2026-12-23T01:45:00Z"
   },
   {
    "d": "23",
@@ -54,9 +33,30 @@
   {
    "d": "23",
    "mo": "DEZ",
-   "missao": "Falcon 9 · Starlink 15-19",
+   "missao": "Falcon 9 · Starlink 15-21",
    "sub": "SpaceX · Vandenberg, Califórnia (EUA) · 23/12, 17:02 (Brasília) · comunicações",
    "net": "2026-12-23T20:02:00Z"
+  },
+  {
+   "d": "24",
+   "mo": "DEZ",
+   "missao": "Long March 2C · carga não divulgada",
+   "sub": "CASC · Xichang (China) · 24/12, 11:25 (Brasília)",
+   "net": "2026-12-24T14:25:00Z"
+  },
+  {
+   "d": "26",
+   "mo": "DEZ",
+   "missao": "Long March 4B · carga não divulgada",
+   "sub": "CASC · Jiuquan (China) · 26/12, 08:40 (Brasília)",
+   "net": "2026-12-26T11:40:00Z"
+  },
+  {
+   "d": "26",
+   "mo": "DEZ",
+   "missao": "Smart Dragon 3 · carga não divulgada",
+   "sub": "China Rocket Co. Ltd. · Haiyang · plataforma marítima (China) · 26/12, 21:00 (Brasília)",
+   "net": "2026-12-27T00:00:00Z"
   }
  ]
 }
