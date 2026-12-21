@@ -1,44 +1,52 @@
 {
- "updated": "2026-12-20T15:27:20.755Z",
+ "updated": "2026-12-21T19:30:30.366Z",
  "items": [
+  {
+   "title": "Empresas privadas vão pousar astronautas na Lua. Mas quem está mandando?",
+   "link": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+   "date": "Mon, 21 Dec 2026 19:11:18 +0000",
+   "desc": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
+   "src": "Ars Technica",
+   "translated": true
+  },
+  {
+   "title": "Podemos ter avistado um aglomerado das primeiras estrelas do Universo",
+   "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+   "date": "Mon, 21 Dec 2026 16:54:31 +0000",
+   "desc": "The earliest stars were built with little beyond hydrogen and helium.",
+   "src": "Ars Technica",
+   "translated": true
+  },
+  {
+   "title": "Ministros da UE não conseguem chegar a acordo sobre emissões de automóveis e leis fabricadas na Europa",
+   "link": "https://cleantechnica.com/2026/12/21/eu-ministers-fail-to-agree-car-emission-and-made-in-europe-laws/",
+   "date": "Mon, 21 Dec 2026 16:38:59 +0000",
+   "desc": "The deal crashed after Germany, France and Italy rewrote the proposal to favour biofuels vehicles over affordable electric vehicles. EU governments failed today",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "Estilo divisor, dinâmica divina: o Mercedes-AMG GT 55 cupê de 4 portas",
+   "link": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
+   "date": "Mon, 21 Dec 2026 16:00:33 +0000",
+   "desc": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.",
+   "src": "Ars Technica",
+   "translated": true
+  },
+  {
+   "title": "Participação de EV salta para 73%(!) e startups chinesas brilham – Relatório de vendas de EV na China de novembro",
+   "link": "https://cleantechnica.com/2026/12/20/ev-share-jumps-to-73-and-chinese-startups-shine-china-ev-sales-report-for-november/",
+   "date": "Mon, 21 Dec 2026 04:55:23 +0000",
+   "desc": "Thanks to high gas prices and a never-ending wave of new BEVs, electrification is sprinting forward every passing month, with November reaching a new record, 73",
+   "src": "CleanTechnica",
+   "translated": true
+  },
   {
    "title": "Projeto Zombie Clean Hydrogen sobrevive ao Trump Chopper… Agora vem a parte difícil",
    "link": "https://cleantechnica.com/2026/12/20/zombie-clean-hydrogen-arches-california-trump-energy-policy/",
    "date": "Sun, 20 Dec 2026 14:56:05 +0000",
    "desc": "The $7 billion on-again, off-again Regional Clean Hydrogen Hubs program is on again, with California among the awardees to benefit from the restoration of fundi",
    "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "O piloto geotérmico da Fervo recuperou 70% de sua água. Cape tem como meta mais de 99%.",
-   "link": "https://cleantechnica.com/2026/12/20/fervos-geothermal-pilot-recovered-70-of-its-water-cape-targets-more-than-99/",
-   "date": "Sun, 20 Dec 2026 14:31:51 +0000",
-   "desc": "Fervo Energy's Project Red pilot in Nevada has returned around 70% of the water circulated through its engineered geothermal reservoir. Monthly regulatory recor",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "XPENG P7: um EV quase perfeito que os políticos dos EUA não vão deixar você comprar",
-   "link": "https://cleantechnica.com/2026/12/19/xpeng-p7-an-almost-perfect-ev-that-us-politicians-wont-let-you-buy/",
-   "date": "Sun, 20 Dec 2026 03:41:16 +0000",
-   "desc": "At Auto Guangzhou, XPENG announced that the next P7 is coming to Europe. A few days prior, I had a chance to drive it. I had previously driven the P7 in Beijing",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "Aqui está o roteiro para o primeiro vôo da Starship da Costa Espacial da Flórida",
-   "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-   "date": "Fri, 18 Dec 2026 21:06:44 +0000",
-   "desc": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
-   "src": "Ars Technica",
-   "translated": true
-  },
-  {
-   "title": "\"Macarrão de bateria\" comestível usado para alimentar implantes",
-   "link": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
-   "date": "Fri, 18 Dec 2026 17:00:17 +0000",
-   "desc": "A biodegradable battery noodle can link up with devices in the digestive tract.",
-   "src": "Ars Technica",
    "translated": true
   },
   {
@@ -63,14 +71,6 @@
    "date": "Fri, 18 Dec 2026 06:33:00 +0000",
    "desc": "ESA ended 2026 by declaring its pending independence from NASA. The post ESA Ends 2026 on a Path to Independence appeared first on Payload.",
    "src": "Payload",
-   "translated": true
-  },
-  {
-   "title": "Moog fornecerá propulsores de cruzeiro para a missão SkyFall Mars da NASA",
-   "link": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
-   "date": "Thu, 17 Dec 2026 15:52:56 +0000",
-   "desc": "East Aurora, NY - Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thr",
-   "src": "SpaceNews",
    "translated": true
   }
  ]
