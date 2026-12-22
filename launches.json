@@ -1,20 +1,13 @@
 {
- "updated": "2026-12-21T19:02:42.999Z",
+ "updated": "2026-12-22T16:51:38.193Z",
  "source": "https://ll.thespacedevs.com",
  "items": [
   {
-   "d": "21",
+   "d": "22",
    "mo": "DEZ",
-   "missao": "Starship · Starlink 31-3 (Starship Flight 16)",
-   "sub": "SpaceX · Starbase, Texas (EUA) · 21/12, 18:10 (Brasília) · comunicações",
-   "net": "2026-12-21T21:10:35Z"
-  },
-  {
-   "d": "21",
-   "mo": "DEZ",
-   "missao": "Ariane 62 · Metop-SG B1",
-   "sub": "Arianespace · Centro Espacial de Kourou (Guiana Francesa) · 21/12, 21:36 (Brasília) · observação da Terra",
-   "net": "2026-12-22T00:36:00Z"
+   "missao": "Soyuz 2.1b/Fregat · Kosmos (EKS 7/Tundra 7?)",
+   "sub": "Russian Space Forces · Plesetsk (Rússia) · 22/12, 18:00 (Brasília) · carga militar/classificada",
+   "net": "2026-12-22T21:00:00Z"
   },
   {
    "d": "22",
@@ -22,13 +15,6 @@
    "missao": "Electron · LOX'd & Loaded (LOXSAT 1)",
    "sub": "Rocket Lab · Mahia (Nova Zelândia) · 22/12, 22:45 (Brasília)",
    "net": "2026-12-23T01:45:00Z"
-  },
-  {
-   "d": "23",
-   "mo": "DEZ",
-   "missao": "Vega-C · IRIDE 1",
-   "sub": "Avio S.p.A · Centro Espacial de Kourou (Guiana Francesa) · 23/12, 06:44 (Brasília) · observação da Terra",
-   "net": "2026-12-23T09:44:25Z"
   },
   {
    "d": "23",
@@ -47,6 +33,13 @@
   {
    "d": "26",
    "mo": "DEZ",
+   "missao": "Electron · BlackSky Gen-3 7",
+   "sub": "Rocket Lab · Mahia (Nova Zelândia) · 26/12, 02:15 (Brasília) · observação da Terra",
+   "net": "2026-12-26T05:15:00Z"
+  },
+  {
+   "d": "26",
+   "mo": "DEZ",
    "missao": "Long March 4B · carga não divulgada",
    "sub": "CASC · Jiuquan (China) · 26/12, 08:40 (Brasília)",
    "net": "2026-12-26T11:40:00Z"
@@ -54,9 +47,16 @@
   {
    "d": "26",
    "mo": "DEZ",
-   "missao": "Smart Dragon 3 · carga não divulgada",
-   "sub": "China Rocket Co. Ltd. · Haiyang · plataforma marítima (China) · 26/12, 21:00 (Brasília)",
-   "net": "2026-12-27T00:00:00Z"
+   "missao": "Smart Dragon 3 · Geely Constellation 07?",
+   "sub": "China Rocket Co. Ltd. · Haiyang · plataforma marítima (China) · 26/12, 21:50 (Brasília) · comunicações",
+   "net": "2026-12-27T00:50:00Z"
+  },
+  {
+   "d": "27",
+   "mo": "DEZ",
+   "missao": "Falcon 9 · USSF-494",
+   "sub": "SpaceX · Vandenberg, Califórnia (EUA) · 27/12, 22:48 (Brasília) · carga militar/classificada",
+   "net": "2026-12-28T01:48:00Z"
   }
  ]
 }
