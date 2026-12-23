@@ -1,12 +1,52 @@
 {
- "updated": "2026-12-22T17:16:16.751Z",
+ "updated": "2026-12-23T16:53:34.964Z",
  "items": [
   {
-   "title": "Uh-oh – o Congresso não está mais reafirmando apoio ao seu foguete favorito",
-   "link": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
-   "date": "Tue, 22 Dec 2026 15:22:25 +0000",
-   "desc": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
+   "title": "Regulamentações de IA dos EUA, dos princípios às (falta de) ações",
+   "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+   "date": "Wed, 23 Dec 2026 16:01:07 +0000",
+   "desc": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
    "src": "Ars Technica",
+   "translated": true
+  },
+  {
+   "title": "Despacho de bateria doméstica de 745 MW da Califórnia mostra crescimento de VPPs",
+   "link": "https://cleantechnica.com/2026/12/23/california-745-mw-home-battery-vpp-dispatch/",
+   "date": "Wed, 23 Dec 2026 15:39:46 +0000",
+   "desc": "California’s 745 MW battery dispatch and independent Massachusetts evidence show how virtual power plants become dependable grid services. The post California's",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "O triunfo da nave estelar no Texas esta semana também é uma vitória para a NASA",
+   "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+   "date": "Wed, 23 Dec 2026 15:34:47 +0000",
+   "desc": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+   "src": "Ars Technica",
+   "translated": true
+  },
+  {
+   "title": "Shell abandona Silicon Ranch, principal produtor independente de energia solar, porque é claro que o fizeram",
+   "link": "https://cleantechnica.com/2026/12/22/solar-power-shell-silicon-ranch-strategi-investing/",
+   "date": "Tue, 22 Dec 2026 23:56:57 +0000",
+   "desc": "The leading independent solar power producer Silicon Ranch, known for its farm-friendly business model, says good-bye to Shell, hello to Apollo. The post Shell ",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "NASA agenda caminhadas espaciais de emergência para estação espacial devido a problema térmico",
+   "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+   "date": "Tue, 22 Dec 2026 23:14:44 +0000",
+   "desc": "Historically, NASA has moved quickly to address issues with the cooling system.",
+   "src": "Ars Technica",
+   "translated": true
+  },
+  {
+   "title": "A primeira captura dupla da SpaceX Starship marca o início da reutilização total",
+   "link": "https://payloadspace.com/spacex-starships-first-double-catch-marks-start-of-full-reusability/",
+   "date": "Tue, 22 Dec 2026 19:58:01 +0000",
+   "desc": "Move over Odell Beckham Jr., there’s a new contender for catch of the century. The post SpaceX Starship’s First Double Catch Marks Start of Full Reusability app",
+   "src": "Payload",
    "translated": true
   },
   {
@@ -31,46 +71,6 @@
    "date": "Tue, 22 Dec 2026 13:55:00 +0000",
    "desc": "Xona recently weathered anomalies on both its first satellite, Pulsar-0, and one of the experimental satellites it launched in October. The post Exclusive: Xona",
    "src": "Payload",
-   "translated": true
-  },
-  {
-   "title": "2026 encerrado: crise de lançamento",
-   "link": "https://payloadspace.com/2026-wrapped-launch-crunch/",
-   "date": "Tue, 22 Dec 2026 13:45:00 +0000",
-   "desc": "When news broke this year that SpaceX would reportedly be pausing rideshare missions—and retiring its Falcon 9 rocket—the industry realized it would soon be fac",
-   "src": "Payload",
-   "translated": true
-  },
-  {
-   "title": "Lançado o novo ET5T da NIO, a partir de RMB 278.800 (US$ 41.575)",
-   "link": "https://cleantechnica.com/2026/12/21/the-nio-all-new-et5t-unveiled-starting-at-rmb-278800-41575/",
-   "date": "Tue, 22 Dec 2026 04:57:26 +0000",
-   "desc": "On December 19, at NIO Day 2026 in Wuhan, NIO officially launched the All-New ET5T, its smart electric tourer, and announced the pricing. The Long Range Version",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "O Nissan LEAF ainda está em funcionamento – preços e especificações para 2027",
-   "link": "https://cleantechnica.com/2026/12/21/nissan-leaf-is-still-going-2027-pricing-specs/",
-   "date": "Tue, 22 Dec 2026 04:46:36 +0000",
-   "desc": "The Nissan LEAF was the best selling electric vehicle of all time for quite a while, until the Tesla Model 3 and Tesla Model Y came along and quickly stole its ",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "A nave estelar da SpaceX está finalmente “operacional”? Sim, com algumas ressalvas.",
-   "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
-   "date": "Tue, 22 Dec 2026 03:49:39 +0000",
-   "desc": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
-   "src": "Ars Technica",
-   "translated": true
-  },
-  {
-   "title": "A nova extensão de navegador da EFF reduz o Google e o Bing a apenas os links",
-   "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-   "date": "Mon, 21 Dec 2026 22:11:56 +0000",
-   "desc": "A clever workaround strips AI summaries while preserving useful search tools.",
-   "src": "Ars Technica",
    "translated": true
   }
  ]
