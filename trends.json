@@ -1,43 +1,51 @@
 {
- "updated": "2026-12-23T16:53:34.964Z",
+ "updated": "2026-12-24T16:52:35.404Z",
  "items": [
+  {
+   "title": "A reforma da CHP da Alemanha é um alerta para seus planos de hidrogênio",
+   "link": "https://cleantechnica.com/2026/12/24/germany-chp-reform-warning-hydrogen-plans/",
+   "date": "Thu, 24 Dec 2026 16:31:37 +0000",
+   "desc": "Germany still expects hydrogen to become the main fuel for decarbonizing much of its combined heat and power fleet. Its cabinet has just approved subsidy rules ",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "Declaração da SpaceX sobre a Ucrânia não consegue salvar o CEO Elon Musk do Congresso",
+   "link": "https://cleantechnica.com/2026/12/23/ukraine-spacex-statement-elon-musk-congress-investigation/",
+   "date": "Thu, 24 Dec 2026 03:05:38 +0000",
+   "desc": "Members of the US Congress have some questions for SpaceX CEO Elon Musk. The post SpaceX Statement On Ukraine Fails To Save CEO Elon Musk From Congress appeared",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "Indústria solar dos EUA aplaude aprovação da lei agrícola",
+   "link": "https://cleantechnica.com/2026/12/23/us-solar-industry-cheers-passage-of-the-farm-bill/",
+   "date": "Thu, 24 Dec 2026 02:27:25 +0000",
+   "desc": "US farmers have been struggling. Even with enormous amounts of federal aid (about $44 billion in 2026), tariffs and economic malaise have put farmers in a serio",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "Enfrentando investigações do Congresso, a SpaceX detalha suas restrições ao Starlink na Ucrânia",
+   "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+   "date": "Wed, 23 Dec 2026 21:00:50 +0000",
+   "desc": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+   "src": "Ars Technica",
+   "translated": true
+  },
+  {
+   "title": "\"Evite americanismos\": afogado em reclamações sobre IA, juiz do Reino Unido sugere instruções melhores",
+   "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+   "date": "Wed, 23 Dec 2026 18:30:32 +0000",
+   "desc": "Without good prompts, AI writes too many words too quickly.",
+   "src": "Ars Technica",
+   "translated": true
+  },
   {
    "title": "Regulamentações de IA dos EUA, dos princípios às (falta de) ações",
    "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
    "date": "Wed, 23 Dec 2026 16:01:07 +0000",
    "desc": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-   "src": "Ars Technica",
-   "translated": true
-  },
-  {
-   "title": "Despacho de bateria doméstica de 745 MW da Califórnia mostra crescimento de VPPs",
-   "link": "https://cleantechnica.com/2026/12/23/california-745-mw-home-battery-vpp-dispatch/",
-   "date": "Wed, 23 Dec 2026 15:39:46 +0000",
-   "desc": "California’s 745 MW battery dispatch and independent Massachusetts evidence show how virtual power plants become dependable grid services. The post California's",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "O triunfo da nave estelar no Texas esta semana também é uma vitória para a NASA",
-   "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-   "date": "Wed, 23 Dec 2026 15:34:47 +0000",
-   "desc": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-   "src": "Ars Technica",
-   "translated": true
-  },
-  {
-   "title": "Shell abandona Silicon Ranch, principal produtor independente de energia solar, porque é claro que o fizeram",
-   "link": "https://cleantechnica.com/2026/12/22/solar-power-shell-silicon-ranch-strategi-investing/",
-   "date": "Tue, 22 Dec 2026 23:56:57 +0000",
-   "desc": "The leading independent solar power producer Silicon Ranch, known for its farm-friendly business model, says good-bye to Shell, hello to Apollo. The post Shell ",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "NASA agenda caminhadas espaciais de emergência para estação espacial devido a problema térmico",
-   "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-   "date": "Tue, 22 Dec 2026 23:14:44 +0000",
-   "desc": "Historically, NASA has moved quickly to address issues with the cooling system.",
    "src": "Ars Technica",
    "translated": true
   },
@@ -55,14 +63,6 @@
    "date": "Tue, 22 Dec 2026 15:00:00 +0000",
    "desc": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geo",
    "src": "SpaceNews",
-   "translated": true
-  },
-  {
-   "title": "A Grã-Bretanha finalmente colocou os clientes do hidrogênio à frente das metas de produção",
-   "link": "https://cleantechnica.com/2026/12/22/britain-finally-put-hydrogens-customers-ahead-of-production-targets/",
-   "date": "Tue, 22 Dec 2026 14:46:30 +0000",
-   "desc": "Britain's December hydrogen policy has a sentence its 2021 strategy badly needed: electrification will almost always be cheaper than hydrogen where both can do ",
-   "src": "CleanTechnica",
    "translated": true
   },
   {
