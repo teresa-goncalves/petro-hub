@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:35:01.265Z",
+ "updated": "2026-12-25T08:42:39.027Z",
  "quotes": [
   {
    "sym": "BZ=F",
@@ -134,7 +134,7 @@
    "name": "Euro (EUR/BRL)",
    "group": "fx",
    "price": 6.05,
-   "changePct": -0.02,
+   "changePct": 0.01,
    "currency": "BRL"
   }
  ]
