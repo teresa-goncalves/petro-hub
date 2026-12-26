@@ -1,20 +1,13 @@
 {
- "updated": "2026-12-25T16:37:36.643Z",
+ "updated": "2026-12-26T15:43:17.468Z",
  "source": "https://ll.thespacedevs.com",
  "items": [
   {
    "d": "26",
    "mo": "DEZ",
-   "missao": "Long March 4B · carga não divulgada",
-   "sub": "CASC · Jiuquan (China) · 26/12, 08:40 (Brasília)",
-   "net": "2026-12-26T11:40:00Z"
-  },
-  {
-   "d": "26",
-   "mo": "DEZ",
    "missao": "Falcon 9 · Starlink 15-21",
-   "sub": "SpaceX · Vandenberg, Califórnia (EUA) · 26/12, 16:18 (Brasília) · comunicações",
-   "net": "2026-12-26T19:18:00Z"
+   "sub": "SpaceX · Vandenberg, Califórnia (EUA) · 26/12, 17:07 (Brasília) · comunicações",
+   "net": "2026-12-26T20:07:45Z"
   },
   {
    "d": "26",
@@ -45,18 +38,25 @@
    "net": "2026-12-30T01:20:00Z"
   },
   {
-   "d": "--",
-   "mo": "",
-   "missao": "Soyuz 2.1b/Fregat · Kosmos (EKS 7/Tundra 7?)",
-   "sub": "Russian Space Forces · Plesetsk (Rússia) · data a confirmar · carga militar/classificada",
-   "net": "2026-12-31T00:00:00Z"
-  },
-  {
    "d": "02",
    "mo": "JAN",
    "missao": "Falcon 9 · Starlink 15-19",
    "sub": "SpaceX · Vandenberg, Califórnia (EUA) · 02/01, 14:38 (Brasília) · comunicações",
    "net": "2027-01-02T17:38:00Z"
+  },
+  {
+   "d": "10",
+   "mo": "JAN",
+   "missao": "H3-30 · IGS Optical Time Diversification 1",
+   "sub": "MHI · Tanegashima (Japão) · 10/01, 20:00 (Brasília) · carga militar/classificada",
+   "net": "2027-01-10T23:00:00Z"
+  },
+  {
+   "d": "16",
+   "mo": "JAN",
+   "missao": "Long March 12 · SatNet LEO TBD?",
+   "sub": "CASC · Wenchang (China) · 16/01, 11:00 (Brasília) · comunicações",
+   "net": "2027-01-16T14:00:00Z"
   }
  ]
 }
