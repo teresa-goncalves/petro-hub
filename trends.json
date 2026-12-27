@@ -1,19 +1,27 @@
 {
- "updated": "2026-12-26T15:55:54.797Z",
+ "updated": "2026-12-27T16:40:29.629Z",
  "items": [
   {
-   "title": "Empreendimento automotivo Japão-China define carro EV Kei para lançamento em 2027",
-   "link": "https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch/",
-   "date": "Sat, 26 Dec 2026 03:46:00 +0000",
-   "desc": "Launched on Christmas Day, Chery-backed EMT prepares is dedicated electric kei car for Japan, targets gasoline-car pricing CHRISTMAS Day was specifically chosen",
+   "title": "XPENG YoYo oferece serviço Robotaxi de nível de classe executiva",
+   "link": "https://cleantechnica.com/2026/12/26/xpeng-yoyo-offers-business-class-robotaxi-service/",
+   "date": "Sun, 27 Dec 2026 04:11:45 +0000",
+   "desc": "Last month, I had the opportunity to take a test ride in an XPENG YoYo Robotaxi near their headquarters in Guangzhou, ahead of its recent public launch. I was a",
    "src": "CleanTechnica",
    "translated": true
   },
   {
-   "title": "Regulador facilita requisitos solares domésticos nas Filipinas, mas reforça supervisão do instalador",
-   "link": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/",
-   "date": "Sat, 26 Dec 2026 02:13:17 +0000",
-   "desc": "The Philippine Department of Energy encourages rooftop solar by increasing installer requirements for safety, service quality The Department of Energy (DOE) is ",
+   "title": "O pequeno motor verde a hidrogênio da Europa continua tentando, porque a Rússia (e o Irã também)",
+   "link": "https://cleantechnica.com/2026/12/26/green-hydrogen-beats-natural-gas-brickworks-uk-wienerberger/",
+   "date": "Sun, 27 Dec 2026 04:10:46 +0000",
+   "desc": "A brickworks in the UK plans to replace its gas-fired kilns with green hydrogen, laying the groundwork to decarbonize other facilities around the world The post",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "A SpaceX está construindo data centers mais rápido do que qualquer um – eles estão ajudando ou prejudicando o clima?",
+   "link": "https://cleantechnica.com/2026/12/26/spacex-is-building-data-centers-faster-than-anyone-are-they-helping-or-hurting-the-climate/",
+   "date": "Sun, 27 Dec 2026 03:24:14 +0000",
+   "desc": "SpaceX has become the biggest builder of AI data centers in the country, and maybe the world. It started with xAI's Colossus in Memphis, and in less than three ",
    "src": "CleanTechnica",
    "translated": true
   },
@@ -23,14 +31,6 @@
    "date": "Fri, 25 Dec 2026 13:30:00 +0000",
    "desc": "2026 was an exciting year for lunar lovers, with April’s round-the-Moon Artemis II mission providing a daily dose of “Moon joy”—and enough high-def photos and v",
    "src": "Payload",
-   "translated": true
-  },
-  {
-   "title": "Acidente fatal entre Tesla modelo 3 e trailer de trator resulta em processo de homicídio culposo",
-   "link": "https://cleantechnica.com/2026/12/24/fatal-crash-between-tesla-model-3-and-tractor-trailer-results-in-wrongful-death-lawsuit/",
-   "date": "Thu, 24 Dec 2026 17:50:18 +0000",
-   "desc": "SpaceX this week pulled off a stunning achievement - a &#8220;double catch&#8221; of its reusable rockets. So it is a source of confusion to many why Tesla - wh",
-   "src": "CleanTechnica",
    "translated": true
   },
   {
@@ -66,7 +66,7 @@
    "translated": true
   },
   {
-   "title": "Sparkwing está pronto para GEO: Primeira asa de voo geoestacionária concluída para o HummingSat da SWISSto12",
+   "title": "Sparkwing está pronto para GEO: primeira asa de voo geoestacionária concluída para o HummingSat da SWISSto12",
    "link": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
    "date": "Tue, 22 Dec 2026 15:00:00 +0000",
    "desc": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geo",
