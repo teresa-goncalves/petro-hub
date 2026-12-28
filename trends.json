@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-27T16:40:29.629Z",
+ "updated": "2026-12-28T20:22:37.086Z",
  "items": [
+  {
+   "title": "5 principais de 2026: nuclear",
+   "link": "https://payloadspace.com/top-5-of-2026-nuclear/",
+   "date": "Mon, 28 Dec 2026 13:30:00 +0000",
+   "desc": "A lunar economy only works if the hardware sent to the Moon can operate for more than 14 days of lunar sunshine at a time. That’s where nuclear power comes in. ",
+   "src": "Payload",
+   "translated": true
+  },
+  {
+   "title": "2026 foi o ano em que a IA mudou a segurança para sempre",
+   "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "date": "Mon, 28 Dec 2026 13:00:38 +0000",
+   "desc": "The good, the bad, and the hype of AI's role in today's security regimens.",
+   "src": "Ars Technica",
+   "translated": true
+  },
+  {
+   "title": "A mudança para o transporte elétrico está abrindo novos caminhos de carreira em todo o mundo",
+   "link": "https://cleantechnica.com/2026/12/27/the-shift-to-electric-transportation-is-opening-new-career-paths-around-the-world/",
+   "date": "Mon, 28 Dec 2026 04:02:38 +0000",
+   "desc": "From electric motorbikes in Kenya to e-buses in India and auto plants in Michigan, turning the EV shift into green jobs takes the right mix of policy, financing",
+   "src": "CleanTechnica",
+   "translated": true
+  },
   {
    "title": "XPENG YoYo oferece serviço Robotaxi de nível de classe executiva",
    "link": "https://cleantechnica.com/2026/12/26/xpeng-yoyo-offers-business-class-robotaxi-service/",
@@ -10,18 +34,10 @@
    "translated": true
   },
   {
-   "title": "O pequeno motor verde a hidrogênio da Europa continua tentando, porque a Rússia (e o Irã também)",
+   "title": "O pequeno motor verde de hidrogênio da Europa continua tentando, porque a Rússia (e o Irã também)",
    "link": "https://cleantechnica.com/2026/12/26/green-hydrogen-beats-natural-gas-brickworks-uk-wienerberger/",
    "date": "Sun, 27 Dec 2026 04:10:46 +0000",
    "desc": "A brickworks in the UK plans to replace its gas-fired kilns with green hydrogen, laying the groundwork to decarbonize other facilities around the world The post",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "A SpaceX está construindo data centers mais rápido do que qualquer um – eles estão ajudando ou prejudicando o clima?",
-   "link": "https://cleantechnica.com/2026/12/26/spacex-is-building-data-centers-faster-than-anyone-are-they-helping-or-hurting-the-climate/",
-   "date": "Sun, 27 Dec 2026 03:24:14 +0000",
-   "desc": "SpaceX has become the biggest builder of AI data centers in the country, and maybe the world. It started with xAI's Colossus in Memphis, and in less than three ",
    "src": "CleanTechnica",
    "translated": true
   },
@@ -50,27 +66,11 @@
    "translated": true
   },
   {
-   "title": "Regulamentações de IA dos EUA, dos princípios às (falta de) ações",
-   "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-   "date": "Wed, 23 Dec 2026 16:01:07 +0000",
-   "desc": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-   "src": "Ars Technica",
-   "translated": true
-  },
-  {
    "title": "A primeira captura dupla da SpaceX Starship marca o início da reutilização total",
    "link": "https://payloadspace.com/spacex-starships-first-double-catch-marks-start-of-full-reusability/",
    "date": "Tue, 22 Dec 2026 19:58:01 +0000",
    "desc": "Move over Odell Beckham Jr., there’s a new contender for catch of the century. The post SpaceX Starship’s First Double Catch Marks Start of Full Reusability app",
    "src": "Payload",
-   "translated": true
-  },
-  {
-   "title": "Sparkwing está pronto para GEO: primeira asa de voo geoestacionária concluída para o HummingSat da SWISSto12",
-   "link": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
-   "date": "Tue, 22 Dec 2026 15:00:00 +0000",
-   "desc": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geo",
-   "src": "SpaceNews",
    "translated": true
   }
  ]
