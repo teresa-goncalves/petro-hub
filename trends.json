@@ -1,8 +1,48 @@
 {
- "updated": "2026-12-28T20:22:37.086Z",
+ "updated": "2026-12-29T17:34:55.582Z",
  "items": [
   {
-   "title": "5 principais de 2026: nuclear",
+   "title": "Os 5 principais de 2026: Satcom",
+   "link": "https://payloadspace.com/top-5-of-2026-satcom/",
+   "date": "Tue, 29 Dec 2026 13:30:00 +0000",
+   "desc": "The launch crunch and orbital data centers may have hogged the space spotlight this year, but satcom had a big 2026 of its own. The post Top 5 of 2026: Satcom a",
+   "src": "Payload",
+   "translated": true
+  },
+  {
+   "title": "O veículo elétrico mais maluco do mundo está de volta (entrevista exclusiva da CleanTechnica, parte 2)",
+   "link": "https://cleantechnica.com/2026/12/29/electric-float-rose-bowl-parade-evs-lcftra/",
+   "date": "Tue, 29 Dec 2026 10:00:52 +0000",
+   "desc": "The craziest-looking EV in the world is a one-of-a-kind all-electric float making its debut at the Rose Parade in Pasadena, California on New Year's Day. The po",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "Como as megacidades sufocantes tornaram a China a superpotência mundial de veículos elétricos",
+   "link": "https://cleantechnica.com/2026/12/29/how-choking-megacities-made-china-the-worlds-ev-superpower/",
+   "date": "Tue, 29 Dec 2026 07:05:20 +0000",
+   "desc": "I WAS in China in the middle of “airpocalypse” in 2013. The stamp on my passport read November 2013, landing in Beijing then taking a train to Anhui. I was with",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "Declarações engraçadas de Elon Musk sobre a BYD em 2011",
+   "link": "https://cleantechnica.com/2026/12/28/elon-musks-hilarious-statements-on-byd-in-2011/",
+   "date": "Tue, 29 Dec 2026 04:55:52 +0000",
+   "desc": "Back when we started covering electric vehicles here on CleanTechnica in the early 2010s, BYD had one electric vehicle, the e6. Admittedly, it was not a fun car",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "As tentativas de Trump de sustentar o carvão não estão funcionando",
+   "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+   "date": "Mon, 28 Dec 2026 21:06:04 +0000",
+   "desc": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+   "src": "Ars Technica",
+   "translated": true
+  },
+  {
+   "title": "Os 5 principais de 2026: energia nuclear",
    "link": "https://payloadspace.com/top-5-of-2026-nuclear/",
    "date": "Mon, 28 Dec 2026 13:30:00 +0000",
    "desc": "A lunar economy only works if the hardware sent to the Moon can operate for more than 14 days of lunar sunshine at a time. That’s where nuclear power comes in. ",
@@ -18,31 +58,7 @@
    "translated": true
   },
   {
-   "title": "A mudança para o transporte elétrico está abrindo novos caminhos de carreira em todo o mundo",
-   "link": "https://cleantechnica.com/2026/12/27/the-shift-to-electric-transportation-is-opening-new-career-paths-around-the-world/",
-   "date": "Mon, 28 Dec 2026 04:02:38 +0000",
-   "desc": "From electric motorbikes in Kenya to e-buses in India and auto plants in Michigan, turning the EV shift into green jobs takes the right mix of policy, financing",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "XPENG YoYo oferece serviço Robotaxi de nível de classe executiva",
-   "link": "https://cleantechnica.com/2026/12/26/xpeng-yoyo-offers-business-class-robotaxi-service/",
-   "date": "Sun, 27 Dec 2026 04:11:45 +0000",
-   "desc": "Last month, I had the opportunity to take a test ride in an XPENG YoYo Robotaxi near their headquarters in Guangzhou, ahead of its recent public launch. I was a",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "O pequeno motor verde de hidrogênio da Europa continua tentando, porque a Rússia (e o Irã também)",
-   "link": "https://cleantechnica.com/2026/12/26/green-hydrogen-beats-natural-gas-brickworks-uk-wienerberger/",
-   "date": "Sun, 27 Dec 2026 04:10:46 +0000",
-   "desc": "A brickworks in the UK plans to replace its gas-fired kilns with green hydrogen, laying the groundwork to decarbonize other facilities around the world The post",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "5 principais de 2026: Lunar",
+   "title": "Os 5 principais de 2026: Lunar",
    "link": "https://payloadspace.com/top-5-of-2026-lunar/",
    "date": "Fri, 25 Dec 2026 13:30:00 +0000",
    "desc": "2026 was an exciting year for lunar lovers, with April’s round-the-Moon Artemis II mission providing a daily dose of “Moon joy”—and enough high-def photos and v",
@@ -50,27 +66,11 @@
    "translated": true
   },
   {
-   "title": "Enfrentando investigações do Congresso, a SpaceX detalha suas restrições ao Starlink na Ucrânia",
-   "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-   "date": "Wed, 23 Dec 2026 21:00:50 +0000",
-   "desc": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-   "src": "Ars Technica",
-   "translated": true
-  },
-  {
-   "title": "\"Evite americanismos\": afogado em reclamações sobre IA, juiz do Reino Unido sugere instruções melhores",
-   "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-   "date": "Wed, 23 Dec 2026 18:30:32 +0000",
-   "desc": "Without good prompts, AI writes too many words too quickly.",
-   "src": "Ars Technica",
-   "translated": true
-  },
-  {
-   "title": "A primeira captura dupla da SpaceX Starship marca o início da reutilização total",
-   "link": "https://payloadspace.com/spacex-starships-first-double-catch-marks-start-of-full-reusability/",
-   "date": "Tue, 22 Dec 2026 19:58:01 +0000",
-   "desc": "Move over Odell Beckham Jr., there’s a new contender for catch of the century. The post SpaceX Starship’s First Double Catch Marks Start of Full Reusability app",
-   "src": "Payload",
+   "title": "A Sparkwing está pronta para o GEO: a primeira asa de voo geoestacionário foi concluída para o HummingSat da SWISSto12",
+   "link": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
+   "date": "Tue, 22 Dec 2026 15:00:00 +0000",
+   "desc": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geo",
+   "src": "SpaceNews",
    "translated": true
   }
  ]
