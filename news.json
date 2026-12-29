@@ -1,5 +1,122 @@
 [
  {
+  "title": "API vê aumento nos estoques de petróleo bruto dos EUA",
+  "link": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html",
+  "date": "Tue, 29 Dec 2026 16:19:00 -0600",
+  "desc": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States jumped by 8.5 million barrels in the week ending December 25. I",
+  "src": "OilPrice",
+  "reg": "INT",
+  "translated": true
+ },
+ {
+  "title": "Analistas questionam a ameaça de Cuba às exportações de petróleo e GNL dos EUA",
+  "link": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
+  "date": "Tue, 29 Dec 2026 16:00:00 -0600",
+  "desc": "The U.S. strikes on Cuba this Monday prompted a brief spike in oil prices due to the potential for escalation. According to President Trump himself, the strikes",
+  "src": "OilPrice",
+  "reg": "INT",
+  "translated": true
+ },
+ {
+  "title": "Guerras custam aos importadores de energia US$ 680 bilhões em custos extras de combustível",
+  "link": "https://oilprice.com/Energy/Energy-General/Wars-Cost-Energy-Importers-680-Billion-in-Extra-Fuel-Costs.html",
+  "date": "Tue, 29 Dec 2026 15:00:00 -0600",
+  "desc": "Energy importers have paid $680 billion more on buying crude oil, natural gas, and fuels this year as the Iran war and the crippled Russian refining capacity hi",
+  "src": "OilPrice",
+  "reg": "INT",
+  "translated": true
+ },
+ {
+  "title": "Petróleo cai enquanto fluxos de petróleo no Oriente Médio se mantêm",
+  "link": "https://www.rigzone.com/news/wire/oil_falls_as_middle_east_crude_flows_hold-29-dec-2026-185427-article/?rss=true",
+  "date": "Tue, 29 Dec 2026 20:48:51 GMT",
+  "desc": "Oil fell below $90 as Middle Eastern crude flows remained robust despite vessel attacks.",
+  "src": "Rigzone",
+  "reg": "INT",
+  "translated": true
+ },
+ {
+  "title": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
+  "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro",
+  "date": "Tue, 29 Dec 2026 17:33:00 -0300",
+  "desc": "O governo federal teria alcançado superávit primário em 2026 se não fossem as medidas adotadas para conter a alta dos combustíveis provocada pela guerra no Orie",
+  "src": "Agência Brasil",
+  "reg": "BR",
+  "translated": false
+ },
+ {
+  "title": "Colômbia recorre a mais GNL importado à medida que a produção doméstica cai",
+  "link": "https://oilprice.com/Latest-Energy-News/World-News/Colombia-Turns-to-More-Imported-LNG-as-Domestic-Production-Falls.html",
+  "date": "Tue, 29 Dec 2026 14:30:00 -0600",
+  "desc": "Frontera Energy and Excelerate Energy finalized agreements Tuesday to bring a floating LNG import vessel to Colombia's Puerto Bahía terminal, with commercial op",
+  "src": "OilPrice",
+  "reg": "INT",
+  "translated": true
+ },
+ {
+  "title": "Preços do petróleo caem apesar de ataques a petroleiros no Golfo",
+  "link": "https://www.cnnbrasil.com.br/economia/money/precos-do-petroleo-caem-3/",
+  "date": "Tue, 29 Dec 2026 20:24:25 +0000",
+  "desc": "Futuros do Brent acumulam alta de quase 50% e o WTI avança cerca de 40% impulsionados por conflitos geopolíticos e restrições na oferta",
+  "src": "CNN Brasil",
+  "reg": "BR",
+  "translated": false
+ },
+ {
+  "title": "A PETROBRÁS COMEMORA A CHEGADA A MARCA DE 800 MIL BARRIS DE PETRÓLEO POR DIA APENAS NO CAMPO DE MERO",
+  "link": "https://petronoticias.com.br/a-petrobras-comemora-a-chegada-a-marca-de-800-mil-barris-de-petroleo-por-dia-apenas-no-campo-de-mero/",
+  "date": "Tue, 29 Dec 2026 20:00:45 +0000",
+  "desc": "O campo de Mero, localizado no pré-sal da Bacia de Santos, superou, nesta segunda-feira (28), a produção de 800 mil barris de óleo por dia (bpd), ultrapassando ",
+  "src": "Petronotícias",
+  "reg": "BR",
+  "translated": false
+ },
+ {
+  "title": "Emirados Árabes Unidos vêem expansão do PIB de hidrocarbonetos em quase um quinto em 2027",
+  "link": "https://www.rigzone.com/news/wire/uae_sees_hydrocarbon_gdp_expanding_by_nearly_a_fifth_in_2027-29-dec-2026-185425-article/?rss=true",
+  "date": "Tue, 29 Dec 2026 20:00:00 GMT",
+  "desc": "The United Arab Emirates expects its hydrocarbon economy to expand by nearly a fifth next year supported by increased crude oil output and natural gas projects,",
+  "src": "Rigzone",
+  "reg": "INT",
+  "translated": true
+ },
+ {
+  "title": "As energias renováveis ​​estão a reduzir os preços da energia, mas a Europa ainda tem um problema de gás",
+  "link": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Renewables-Are-Cutting-Power-Prices-but-Europe-Still-Has-a-Gas-Problem.html",
+  "date": "Tue, 29 Dec 2026 14:00:00 -0600",
+  "desc": "Europe has spent years arguing about whether renewable electricity is cheap while repeatedly allowing expensive gas to determine what much of its electricity co",
+  "src": "OilPrice",
+  "reg": "INT",
+  "translated": true
+ },
+ {
+  "title": "A INCORPORAÇÃO DA ATMOSMARINE PELA OCEANPACT VAI AMPLIAR OS NEGÓCIOS DA COMPANHIA ATUANDO EM SETORES ESTRATÉGICOS OFFSHORE",
+  "link": "https://petronoticias.com.br/a-incorporacao-da-atmosmarine-pela-oceanpact-vai-ampliar-os-negocios-da-companhia-atuando-em-setores-estrategicos-offshore/",
+  "date": "Tue, 29 Dec 2026 19:00:40 +0000",
+  "desc": "A OceanPact, uma das principais empresas brasileiras de serviços marítimos, anuncia a aquisição da Atmosmarine, empresa especializada em previsão e monitorament",
+  "src": "Petronotícias",
+  "reg": "BR",
+  "translated": false
+ },
+ {
+  "title": "Brent perto de US$ 90, petróleo russo abaixo de US$ 50 enquanto descontos atingem recordes",
+  "link": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html",
+  "date": "Tue, 29 Dec 2026 11:30:00 -0600",
+  "desc": "Some Russian crude is now selling for less than $50 a barrel, despite Brent trading near $90, putting more pressure on Moscow's ability to finance its war in Uk",
+  "src": "OilPrice",
+  "reg": "INT",
+  "translated": true
+ },
+ {
+  "title": "Plataforma P-82 da Petrobras sai de Singapura, viaja cerca de 72 dias e chega ao campo de Búzios hoje",
+  "link": "https://clickpetroleoegas.com.br/petrobras-anuncia-chegada-da-plataforma-p-82-ao-campo-de-buzios-rpc95/",
+  "date": "Tue, 29 Dec 2026 17:18:52 +0000",
+  "desc": "Décima unidade do pré-sal na Bacia de Santos terá capacidade para 225 mil barris diários de petróleo e será conectada a 16 poços, com operação prevista para com",
+  "src": "ClickPetróleoeGás",
+  "reg": "BR",
+  "translated": false
+ },
+ {
   "title": "A Refinaria Dangote depende cada vez mais do petróleo nacional nigeriano",
   "link": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-Increasingly-Relies-on-Domestic-Nigerian-Crude.html",
   "date": "Tue, 29 Dec 2026 10:30:00 -0600",
@@ -14,6 +131,33 @@
   "date": "Tue, 29 Dec 2026 10:15:00 -0600",
   "desc": "Persistent drone strikes in the Strait of Hormuz limited Brent’s downside in thin holiday trading as oil markets largely shrugged off Trump’s attack on Cuba. Ru",
   "src": "OilPrice",
+  "reg": "INT",
+  "translated": true
+ },
+ {
+  "title": "Nova fortaleza reinicia instalação mexicana de GNL após mau funcionamento",
+  "link": "https://www.rigzone.com/news/new_fortress_restarts_mexican_lng_facility_after_malfunction-29-dec-2026-185426-article/?rss=true",
+  "date": "Tue, 29 Dec 2026 15:55:27 GMT",
+  "desc": "The partial restart comes as New York City-based New Fortress Energy faces pressure to fulfill contractual obligations to deliver LNG for power generation in Pu",
+  "src": "Rigzone",
+  "reg": "INT",
+  "translated": true
+ },
+ {
+  "title": "Mercuria se prepara para trazer a primeira importação de petróleo para a Argentina desde 2018",
+  "link": "https://www.rigzone.com/news/wire/mercuria_set_to_bring_1st_oil_imports_to_argentina_since_2018-29-dec-2026-185424-article/?rss=true",
+  "date": "Tue, 29 Dec 2026 15:40:34 GMT",
+  "desc": "Commodity trader Mercuria Energy Group Ltd. is importing a cargo of Brazilian crude oil for its newly acquired refinery in Argentina.",
+  "src": "Rigzone",
+  "reg": "INT",
+  "translated": true
+ },
+ {
+  "title": "JPM lança cobertura de gás natural nos EUA",
+  "link": "https://www.rigzone.com/news/jpm_launches_usa_natural_gas_coverage-29-dec-2026-185423-article/?rss=true",
+  "date": "Tue, 29 Dec 2026 15:32:31 GMT",
+  "desc": "J.P. Morgan has launched coverage of the U.S. natural gas sector.",
+  "src": "Rigzone",
   "reg": "INT",
   "translated": true
  },
@@ -17852,150 +17996,6 @@
   "date": "Sat, 10 Oct 2026 22:20:59 +0000",
   "desc": "A proposta revisa planilhas, bases de dados e premissas usadas pela RenovaCalc no RenovaBio. As versões submetidas pela ANP permanecem em participação social e ",
   "src": "ClickPetróleoeGás",
-  "reg": "BR",
-  "translated": false
- },
- {
-  "title": "Mercado de biocombustíveis do Brasil pode ganhar nova régua para próxima década: MME coloca metas de 2027 a 2036 em consulta até 29 de outubro e prepara mudança baseada no nível registrado em 2018",
-  "link": "https://clickpetroleoegas.com.br/mercado-de-biocombustiveis-do-brasil-pode-ganhar-nova-regua-para-proxima-decada-mme-coloca-metas-de-2027-a-2036-em-consulta-ate-29-de-outubro-e-prepara-mudanca-baseada-no-nivel-registra-afch/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=mercado-de-biocombustiveis-do-brasil-pode-ganhar-nova-regua-para-proxima-decada-mme-coloca-metas-de-2027-a-2036-em-consulta-ate-29-de-outubro-e-prepara-mudanca-baseada-no-nivel-registra-afch",
-  "date": "Sat, 10 Oct 2026 21:45:51 +0000",
-  "desc": "Proposta em discussão definirá a trajetória nacional do RenovaBio e servirá de base para obrigações anuais das distribuidoras e para a demanda por CBIOs. O perc",
-  "src": "ClickPetróleoeGás",
-  "reg": "BR",
-  "translated": false
- },
- {
-  "title": "Pemex precisa de quase US$ 110 bilhões para atingir as metas de produção do México",
-  "link": "https://oilprice.com/Energy/Crude-Oil/Pemex-Needs-Nearly-110-Billion-to-Hit-Mexicos-Output-Targets.html",
-  "date": "Sat, 10 Oct 2026 16:00:00 -0500",
-  "desc": "Mexico is dependent on oil and gas imports for two-thirds of its energy consumption, despite the fact that the country has abundant domestic fossil fuel resourc",
-  "src": "OilPrice",
-  "reg": "INT",
-  "translated": true
- },
- {
-  "title": "SENAI-SP e ITA começam a desenvolver motor flex que pode extrair mais quilômetros do etanol com tecnologia usada em carros de alta performance",
-  "link": "https://clickpetroleoegas.com.br/senai-sp-e-ita-comecam-a-desenvolver-motor-flex-que-pode-extrair-mais-quilometros-do-etanol-com-tecnologia-usada-em-carros-de-alta-performance-afch/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=senai-sp-e-ita-comecam-a-desenvolver-motor-flex-que-pode-extrair-mais-quilometros-do-etanol-com-tecnologia-usada-em-carros-de-alta-performance-afch",
-  "date": "Sat, 10 Oct 2026 20:39:54 +0000",
-  "desc": "Projeto de três anos vai testar uma pré-câmara passiva em motores compactos, com medições de desempenho, consumo e emissões. A proposta é melhorar o aproveitame",
-  "src": "ClickPetróleoeGás",
-  "reg": "BR",
-  "translated": false
- },
- {
-  "title": "Irã diz que petroleiro explodiu após atingir mina no Estreito de Ormuz",
-  "link": "https://www.cnnbrasil.com.br/internacional/ira-diz-que-petroleiro-explodiu-apos-atingir-mina-no-estreito-de-ormuz/",
-  "date": "Sat, 10 Oct 2026 19:37:22 +0000",
-  "desc": "Guarda Revolucionária não especificou nome nem bandeira do navio-tanque; informação foi compartilhada pela mídia estatal iraniana",
-  "src": "CNN Brasil",
-  "reg": "BR",
-  "translated": false
- },
- {
-  "title": "SBM Offshore dispara receita em 216% para US$ 3,5 bilhões no trimestre, eleva projeção anual acima de US$ 6,9 bilhões e encomenda mais 2 cascos Fast4Ward para novos FPSOs",
-  "link": "https://clickpetroleoegas.com.br/sbm-offshore-dispara-receita-em-216-para-us-35-bilhoes-no-trimestre-eleva-projecao-anual-acima-de-us-69-bilhoes-e-encomenda-mais-2-cascos-fast4ward-para-novos-fpsos-ctl01/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=sbm-offshore-dispara-receita-em-216-para-us-35-bilhoes-no-trimestre-eleva-projecao-anual-acima-de-us-69-bilhoes-e-encomenda-mais-2-cascos-fast4ward-para-novos-fpsos-ctl01",
-  "date": "Sat, 10 Oct 2026 18:21:47 +0000",
-  "desc": "SBM Offshore eleva receita trimestral a US$ 3,5 bilhões, aumenta projeção anual acima de US$ 6,9 bilhões e encomenda dois cascos Fast4Ward para novos FPSOs. A S",
-  "src": "ClickPetróleoeGás",
-  "reg": "BR",
-  "translated": false
- },
- {
-  "title": "Campo de Mero recebe 84 sensores sísmicos a 2 mil metros de profundidade, capazes de operar por até 5 anos e transmitir dados por laser para monitorar o pré-sal",
-  "link": "https://clickpetroleoegas.com.br/campo-de-mero-recebe-84-sensores-sismicos-a-2-mil-metros-de-profundidade-capazes-de-operar-por-ate-5-anos-e-transmitir-dados-por-laser-para-monitorar-o-pre-sal-ctl01/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=campo-de-mero-recebe-84-sensores-sismicos-a-2-mil-metros-de-profundidade-capazes-de-operar-por-ate-5-anos-e-transmitir-dados-por-laser-para-monitorar-o-pre-sal-ctl01",
-  "date": "Sat, 10 Oct 2026 18:09:44 +0000",
-  "desc": "Campo de Mero recebe 84 sensores sísmicos a 2 mil metros, com operação de até cinco anos e transmissão óptica para monitorar reservatórios do pré-sal. O Campo d",
-  "src": "ClickPetróleoeGás",
-  "reg": "BR",
-  "translated": false
- },
- {
-  "title": "Drone sai do Reino Unido, cruza fronteira marítima até a Noruega e percorre 290 milhas náuticas para inspecionar emissões de metano em plataforma offshore da Equinor",
-  "link": "https://clickpetroleoegas.com.br/drone-sai-do-reino-unido-cruza-fronteira-maritima-ate-a-noruega-e-percorre-290-milhas-nauticas-para-inspecionar-emissoes-de-metano-em-plataforma-offshore-da-equinor-ctl01/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=drone-sai-do-reino-unido-cruza-fronteira-maritima-ate-a-noruega-e-percorre-290-milhas-nauticas-para-inspecionar-emissoes-de-metano-em-plataforma-offshore-da-equinor-ctl01",
-  "date": "Sat, 10 Oct 2026 18:00:48 +0000",
-  "desc": "O drone da Flylogix voou por 4 horas e 50 minutos entre as Ilhas Shetland e águas norueguesas para medir emissões na plataforma Statfjord B antes de retornar ao",
-  "src": "ClickPetróleoeGás",
-  "reg": "BR",
-  "translated": false
- },
- {
-  "title": "Consórcio de empresas brasileiras prepara contrato de R$ 50 milhões para retirar seis estruturas offshore na Bahia",
-  "link": "https://clickpetroleoegas.com.br/consorcio-de-empresas-brasileiras-prepara-contrato-de-r-50-milhoes-para-retirar-seis-estruturas-offshore-na-bahia-ama01/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=consorcio-de-empresas-brasileiras-prepara-contrato-de-r-50-milhoes-para-retirar-seis-estruturas-offshore-na-bahia-ama01",
-  "date": "Sat, 10 Oct 2026 17:42:44 +0000",
-  "desc": "Belov aguarda a aprovação final dos projetos de engenharia para iniciar um contrato de cerca de R$ 50 milhões no Campo de Itaparica, na Bahia. O Campo de Itapar",
-  "src": "ClickPetróleoeGás",
-  "reg": "BR",
-  "translated": false
- },
- {
-  "title": "Aumentam as exportações de produtos petrolíferos da Rússia",
-  "link": "https://www.rigzone.com/news/wire/russias_oil_product_exports_rise-10-oct-2026-184813-article/?rss=true",
-  "date": "Sat, 10 Oct 2026 12:00:00 GMT",
-  "desc": "Russia's oil product shipments climbed to a three-month high in September.",
-  "src": "Rigzone",
-  "reg": "INT",
-  "translated": true
- },
- {
-  "title": "Subsea7 abre seleção offshore para enfermeiros, eletricistas, mecânicos, marinheiros, almoxarifes e operadores de rádio com prazos até dezembro",
-  "link": "https://clickpetroleoegas.com.br/subsea7-abre-selecao-offshore-para-enfermeiros-eletricistas-mecanicos-marinheiros-almoxarifes-e-operadores-de-radio-com-prazos-ate-dezembro-asaf04/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=subsea7-abre-selecao-offshore-para-enfermeiros-eletricistas-mecanicos-marinheiros-almoxarifes-e-operadores-de-radio-com-prazos-ate-dezembro-asaf04",
-  "date": "Sat, 10 Oct 2026 07:45:55 +0000",
-  "desc": "Companhia mantém oportunidades embarcadas para diferentes áreas técnicas e marítimas, com processos seletivos que começam a encerrar em outubro e seguem até dez",
-  "src": "ClickPetróleoeGás",
-  "reg": "BR",
-  "translated": false
- },
- {
-  "title": "Carro elétrico atrai 87% dos brasileiros com a alta da gasolina, mas preço elevado ainda dificulta a compra; pesquisa revela economia de combustível como principal atrativo",
-  "link": "https://clickpetroleoegas.com.br/carro-eletrico-atrai-87-dos-brasileiros-com-a-alta-da-gasolina-mas-preco-elevado-ainda-dificulta-a-compra-pesquisa-revela-economia-de-combustivel-como-principal-atrativo-vacs75/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=carro-eletrico-atrai-87-dos-brasileiros-com-a-alta-da-gasolina-mas-preco-elevado-ainda-dificulta-a-compra-pesquisa-revela-economia-de-combustivel-como-principal-atrativo-vacs75",
-  "date": "Sat, 10 Oct 2026 03:53:02 +0000",
-  "desc": "Levantamento realizado em julho mostra que motoristas brasileiros enxergam vantagens financeiras na eletrificação, mas o custo de aquisição ainda impede que par",
-  "src": "ClickPetróleoeGás",
-  "reg": "BR",
-  "translated": false
- },
- {
-  "title": "Governo Lula zera impostos federais sobre gasolina, amplia subsídio ao diesel para R$ 3,52 por litro e libera R$ 7,5 bilhões para conter alta dos combustíveis",
-  "link": "https://clickpetroleoegas.com.br/governo-lula-zera-impostos-federais-sobre-gasolina-amplia-subsidio-ao-diesel-para-r-352-por-litro-e-libera-r-75-bilhoes-para-conter-alta-dos-combustiveis-vacs75/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=governo-lula-zera-impostos-federais-sobre-gasolina-amplia-subsidio-ao-diesel-para-r-352-por-litro-e-libera-r-75-bilhoes-para-conter-alta-dos-combustiveis-vacs75",
-  "date": "Sat, 10 Oct 2026 03:37:02 +0000",
-  "desc": "Alta do petróleo provocada pela guerra no Oriente Médio leva equipe econômica a anunciar medidas emergenciais de 30 dias, com expectativa de aliviar os custos p",
-  "src": "ClickPetróleoeGás",
-  "reg": "BR",
-  "translated": false
- },
- {
-  "title": "ANP APROVA ESTUDOS PARA OFERTA DE NOVO BLOCO NO PRÉ-SAL DA BACIA DE CAMPOS COM ELEVADO PONTENCIAL",
-  "link": "https://petronoticias.com.br/anp-aprova-estudos-para-oferta-de-novo-bloco-no-pre-sal-da-bacia-de-campos-com-elevado-pontencial/",
-  "date": "Fri, 09 Oct 2026 22:00:17 +0000",
-  "desc": "Uma semana de muitas novidades para a Bacia de Campos. Após a Petrobrás adquirir novos blocos exploratórios nesta semana por uma oferta bilionária, a diretoria ",
-  "src": "Petronotícias",
-  "reg": "BR",
-  "translated": false
- },
- {
-  "title": "Por que a produção recorde de petróleo não pode resolver a crise do diesel na América",
-  "link": "https://oilprice.com/Energy/Crude-Oil/Why-Record-Crude-Output-Cant-Solve-Americas-Diesel-Crisis.html",
-  "date": "Fri, 09 Oct 2026 17:00:00 -0500",
-  "desc": "The United States is producing more crude oil than ever. According to the Energy Information Administration, U.S. crude production is on track to average a reco",
-  "src": "OilPrice",
-  "reg": "INT",
-  "translated": true
- },
- {
-  "title": "Rússia e Alemanha aumentam fornecimento de diesel enquanto mercado de combustível luta por barris",
-  "link": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Germany-Add-Diesel-Supply-as-Fuel-Market-Scrambles-for-Barrels.html",
-  "date": "Fri, 09 Oct 2026 16:30:00 -0500",
-  "desc": "Russia and Germany are putting more diesel into a global market that has spent months looking for barrels almost anywhere it can find them. President Donald Tru",
-  "src": "OilPrice",
-  "reg": "INT",
-  "translated": true
- },
- {
-  "title": "Petrobras vê Belém como base de apoio a possível polo petrolífero no Amapá",
-  "link": "https://www.cnnbrasil.com.br/infra/petrobras-ve-belem-como-base-de-apoio-a-possivel-polo-petrolifero-no-amapa/",
-  "date": "Fri, 09 Oct 2026 21:13:48 +0000",
-  "desc": "Presidente da estatal, Magda Chambriard aponta necessidade de desenvolver logística no Pará; viabilidade comercial das descobertas ainda depende de novas perfur",
-  "src": "CNN Brasil",
   "reg": "BR",
   "translated": false
  }
