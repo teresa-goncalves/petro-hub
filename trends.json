@@ -1,8 +1,40 @@
 {
- "updated": "2026-12-29T17:34:55.582Z",
+ "updated": "2026-12-30T17:19:37.611Z",
  "items": [
   {
-   "title": "Os 5 principais de 2026: Satcom",
+   "title": "“Red E” está pronto para eliminar a disparidade de gênero dos veículos elétricos",
+   "link": "https://cleantechnica.com/2026/12/30/ev-charging-gender-gap-public-safety-female/",
+   "date": "Wed, 30 Dec 2026 16:16:48 +0000",
+   "desc": "Public EV charging is getting loads easier, with GM and Red E among the stakeholders offering new plug-and-go services that should help narrow the EV sales gend",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "Por que o calor geotérmico holandês está crescendo tão lentamente",
+   "link": "https://cleantechnica.com/2026/12/30/why-dutch-geothermal-heat-is-growing-so-slowly/",
+   "date": "Wed, 30 Dec 2026 16:05:12 +0000",
+   "desc": "At Koppert Cress in the Netherlands, heat from 2.3 kilometers underground now enters the greenhouse heating system through an ordinary heat exchanger. The Aardw",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "Top 5 de 2026: Espaço Profundo Comercial",
+   "link": "https://payloadspace.com/top-5-of-2026-commercial-deep-space/",
+   "date": "Wed, 30 Dec 2026 13:30:00 +0000",
+   "desc": "This year, several commercial-space players, including rocket builders and satellite manufacturers, decided to try their hands at planetary-science missions. Th",
+   "src": "Payload",
+   "translated": true
+  },
+  {
+   "title": "XENITH DA XPENG forma parceria estratégica com Senior Auto e JOYNEXT para acelerar a adoção comercial do chip Turing AI da XPENG",
+   "link": "https://cleantechnica.com/2026/12/29/xpengs-xenith-forms-strategic-partnership-with-senior-auto-and-joynext-to-accelerate-the-commercial-adoption-of-xpengs-turing-ai-chip/",
+   "date": "Wed, 30 Dec 2026 03:47:18 +0000",
+   "desc": "XPENG's chip business arm, XENITH, partners with SENIOR AUTO and JOYNEXT to jointly develop high-performance domain controllers and L4 Physical AI solutions for",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "5 melhores de 2026: Satcom",
    "link": "https://payloadspace.com/top-5-of-2026-satcom/",
    "date": "Tue, 29 Dec 2026 13:30:00 +0000",
    "desc": "The launch crunch and orbital data centers may have hogged the space spotlight this year, but satcom had a big 2026 of its own. The post Top 5 of 2026: Satcom a",
@@ -10,31 +42,7 @@
    "translated": true
   },
   {
-   "title": "O veículo elétrico mais maluco do mundo está de volta (entrevista exclusiva da CleanTechnica, parte 2)",
-   "link": "https://cleantechnica.com/2026/12/29/electric-float-rose-bowl-parade-evs-lcftra/",
-   "date": "Tue, 29 Dec 2026 10:00:52 +0000",
-   "desc": "The craziest-looking EV in the world is a one-of-a-kind all-electric float making its debut at the Rose Parade in Pasadena, California on New Year's Day. The po",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "Como as megacidades sufocantes tornaram a China a superpotência mundial de veículos elétricos",
-   "link": "https://cleantechnica.com/2026/12/29/how-choking-megacities-made-china-the-worlds-ev-superpower/",
-   "date": "Tue, 29 Dec 2026 07:05:20 +0000",
-   "desc": "I WAS in China in the middle of “airpocalypse” in 2013. The stamp on my passport read November 2013, landing in Beijing then taking a train to Anhui. I was with",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "Declarações engraçadas de Elon Musk sobre a BYD em 2011",
-   "link": "https://cleantechnica.com/2026/12/28/elon-musks-hilarious-statements-on-byd-in-2011/",
-   "date": "Tue, 29 Dec 2026 04:55:52 +0000",
-   "desc": "Back when we started covering electric vehicles here on CleanTechnica in the early 2010s, BYD had one electric vehicle, the e6. Admittedly, it was not a fun car",
-   "src": "CleanTechnica",
-   "translated": true
-  },
-  {
-   "title": "As tentativas de Trump de sustentar o carvão não estão funcionando",
+   "title": "As tentativas de Trump de apoiar o carvão não estão funcionando",
    "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
    "date": "Mon, 28 Dec 2026 21:06:04 +0000",
    "desc": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
@@ -42,7 +50,7 @@
    "translated": true
   },
   {
-   "title": "Os 5 principais de 2026: energia nuclear",
+   "title": "5 principais de 2026: nuclear",
    "link": "https://payloadspace.com/top-5-of-2026-nuclear/",
    "date": "Mon, 28 Dec 2026 13:30:00 +0000",
    "desc": "A lunar economy only works if the hardware sent to the Moon can operate for more than 14 days of lunar sunshine at a time. That’s where nuclear power comes in. ",
@@ -58,15 +66,7 @@
    "translated": true
   },
   {
-   "title": "Os 5 principais de 2026: Lunar",
-   "link": "https://payloadspace.com/top-5-of-2026-lunar/",
-   "date": "Fri, 25 Dec 2026 13:30:00 +0000",
-   "desc": "2026 was an exciting year for lunar lovers, with April’s round-the-Moon Artemis II mission providing a daily dose of “Moon joy”—and enough high-def photos and v",
-   "src": "Payload",
-   "translated": true
-  },
-  {
-   "title": "A Sparkwing está pronta para o GEO: a primeira asa de voo geoestacionário foi concluída para o HummingSat da SWISSto12",
+   "title": "Sparkwing está pronto para GEO: Primeira asa de voo geoestacionária concluída para o HummingSat da SWISSto12",
    "link": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
    "date": "Tue, 22 Dec 2026 15:00:00 +0000",
    "desc": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geo",
