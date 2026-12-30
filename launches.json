@@ -1,20 +1,27 @@
 {
- "updated": "2026-12-29T17:18:44.237Z",
+ "updated": "2026-12-30T17:03:01.505Z",
  "source": "https://ll.thespacedevs.com",
  "items": [
   {
-   "d": "29",
-   "mo": "DEZ",
+   "d": "03",
+   "mo": "JAN",
    "missao": "Falcon 9 · USSF-494",
-   "sub": "SpaceX · Vandenberg, Califórnia (EUA) · 29/12, 22:28 (Brasília) · carga militar/classificada",
-   "net": "2026-12-30T01:28:11Z"
+   "sub": "SpaceX · Vandenberg, Califórnia (EUA) · 03/01, 21:11 (Brasília) · carga militar/classificada",
+   "net": "2027-01-04T00:11:00Z"
   },
   {
-   "d": "02",
+   "d": "07",
    "mo": "JAN",
-   "missao": "Falcon 9 · Starlink 15-19",
-   "sub": "SpaceX · Vandenberg, Califórnia (EUA) · 02/01, 14:38 (Brasília) · comunicações",
-   "net": "2027-01-02T17:38:00Z"
+   "missao": "Falcon 9 · Amazon Leo (LF-05)",
+   "sub": "SpaceX · Cabo Canaveral, Flórida (EUA) · 07/01, 20:49 (Brasília) · comunicações",
+   "net": "2027-01-07T23:49:00Z"
+  },
+  {
+   "d": "09",
+   "mo": "JAN",
+   "missao": "Falcon 9 · USSF-xxx (\"R-10\")",
+   "sub": "SpaceX · Vandenberg, Califórnia (EUA) · 09/01, 23:45 (Brasília) · carga militar/classificada",
+   "net": "2027-01-10T02:45:00Z"
   },
   {
    "d": "10",
@@ -22,6 +29,13 @@
    "missao": "H3-30 · IGS Optical Time Diversification 1",
    "sub": "MHI · Tanegashima (Japão) · 10/01, 20:00 (Brasília) · carga militar/classificada",
    "net": "2027-01-10T23:00:00Z"
+  },
+  {
+   "d": "12",
+   "mo": "JAN",
+   "missao": "Falcon 9 · NROL-159",
+   "sub": "SpaceX · Vandenberg, Califórnia (EUA) · 12/01, 15:20 (Brasília) · carga militar/classificada",
+   "net": "2027-01-12T18:20:00Z"
   },
   {
    "d": "16",
@@ -43,20 +57,6 @@
    "missao": "KAIROS · JSDF SDA Demonstration satellite",
    "sub": "Space One · Spaceport Kii, Japão · 22/01, 03:00 (Brasília)",
    "net": "2027-01-22T06:00:00Z"
-  },
-  {
-   "d": "28",
-   "mo": "JAN",
-   "missao": "Electron · Aspera",
-   "sub": "Rocket Lab · Mahia (Nova Zelândia) · 28/01, 21:00 (Brasília) · astrofísica",
-   "net": "2027-01-29T00:00:00Z"
-  },
-  {
-   "d": "--",
-   "mo": "",
-   "missao": "Ariane 62 · Metop-SG B1",
-   "sub": "Arianespace · Centro Espacial de Kourou (Guiana Francesa) · data a confirmar · observação da Terra",
-   "net": "2027-01-31T00:00:00Z"
   }
  ]
 }
