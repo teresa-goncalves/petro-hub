@@ -1,19 +1,27 @@
 {
- "updated": "2026-12-30T17:19:37.611Z",
+ "updated": "2026-12-31T17:32:31.516Z",
  "items": [
   {
-   "title": "“Red E” está pronto para eliminar a disparidade de gênero dos veículos elétricos",
-   "link": "https://cleantechnica.com/2026/12/30/ev-charging-gender-gap-public-safety-female/",
-   "date": "Wed, 30 Dec 2026 16:16:48 +0000",
-   "desc": "Public EV charging is getting loads easier, with GM and Red E among the stakeholders offering new plug-and-go services that should help narrow the EV sales gend",
+   "title": "O ganho de E-metanol da China é a perda de GNL da Rússia com o início da proibição da UE",
+   "link": "https://cleantechnica.com/2026/12/31/russia-lng-eu-ban-china-methanol-renewable-ukraine-war/",
+   "date": "Thu, 31 Dec 2026 15:59:45 +0000",
+   "desc": "E-methanol from China -- made with green hydrogen, captured carbon, and wind power -- will help relieve EU gas supplies when a new ban on imported Russian LNG b",
    "src": "CleanTechnica",
    "translated": true
   },
   {
-   "title": "Por que o calor geotérmico holandês está crescendo tão lentamente",
-   "link": "https://cleantechnica.com/2026/12/30/why-dutch-geothermal-heat-is-growing-so-slowly/",
-   "date": "Wed, 30 Dec 2026 16:05:12 +0000",
-   "desc": "At Koppert Cress in the Netherlands, heat from 2.3 kilometers underground now enters the greenhouse heating system through an ordinary heat exchanger. The Aardw",
+   "title": "Os planos do gasoduto de hidrogénio na Europa precisam de uma verificação do cliente",
+   "link": "https://cleantechnica.com/2026/12/31/europes-hydrogen-pipeline-plans-need-a-customer-check/",
+   "date": "Thu, 31 Dec 2026 15:08:47 +0000",
+   "desc": "Europe’s hydrogen pipelines need credible customers. ACER’s evidence tests demand, investment risks and the next EU priority list. The post Europe's Hydrogen Pi",
+   "src": "CleanTechnica",
+   "translated": true
+  },
+  {
+   "title": "A mídia prevê um enorme caos de cobrança durante os feriados",
+   "link": "https://cleantechnica.com/2026/12/30/media-predicts-massive-charging-chaos-over-holidays/",
+   "date": "Thu, 31 Dec 2026 03:59:44 +0000",
+   "desc": "Leading up to the Christmas holidays in Australia, mainstream media headlines screamed about &#8220;chaos&#8221; for EV drivers as they attempted to charge thei",
    "src": "CleanTechnica",
    "translated": true
   },
@@ -23,14 +31,6 @@
    "date": "Wed, 30 Dec 2026 13:30:00 +0000",
    "desc": "This year, several commercial-space players, including rocket builders and satellite manufacturers, decided to try their hands at planetary-science missions. Th",
    "src": "Payload",
-   "translated": true
-  },
-  {
-   "title": "XENITH DA XPENG forma parceria estratégica com Senior Auto e JOYNEXT para acelerar a adoção comercial do chip Turing AI da XPENG",
-   "link": "https://cleantechnica.com/2026/12/29/xpengs-xenith-forms-strategic-partnership-with-senior-auto-and-joynext-to-accelerate-the-commercial-adoption-of-xpengs-turing-ai-chip/",
-   "date": "Wed, 30 Dec 2026 03:47:18 +0000",
-   "desc": "XPENG's chip business arm, XENITH, partners with SENIOR AUTO and JOYNEXT to jointly develop high-performance domain controllers and L4 Physical AI solutions for",
-   "src": "CleanTechnica",
    "translated": true
   },
   {
@@ -58,18 +58,18 @@
    "translated": true
   },
   {
-   "title": "2026 foi o ano em que a IA mudou a segurança para sempre",
-   "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-   "date": "Mon, 28 Dec 2026 13:00:38 +0000",
-   "desc": "The good, the bad, and the hype of AI's role in today's security regimens.",
-   "src": "Ars Technica",
-   "translated": true
-  },
-  {
    "title": "Sparkwing está pronto para GEO: Primeira asa de voo geoestacionária concluída para o HummingSat da SWISSto12",
    "link": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
    "date": "Tue, 22 Dec 2026 15:00:00 +0000",
    "desc": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geo",
+   "src": "SpaceNews",
+   "translated": true
+  },
+  {
+   "title": "Moog fornecerá propulsores de cruzeiro para a missão SkyFall Mars da NASA",
+   "link": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
+   "date": "Thu, 17 Dec 2026 15:52:56 +0000",
+   "desc": "East Aurora, NY - Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thr",
    "src": "SpaceNews",
    "translated": true
   }
