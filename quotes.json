@@ -1,68 +1,68 @@
 {
- "updated": "2026-12-31T17:44:14.058Z",
+ "updated": "2026-12-31T23:15:14.625Z",
  "quotes": [
   {
    "sym": "BZ=F",
    "name": "Petróleo Brent",
    "group": "commodity",
-   "price": 89.99,
-   "changePct": 6.72,
+   "price": 90.26,
+   "changePct": 7.04,
    "currency": "USD"
   },
   {
    "sym": "PBR",
    "name": "Petrobras (ADR)",
    "group": "oil",
-   "price": 16.51,
-   "changePct": 0.13,
+   "price": 16.53,
+   "changePct": 0.24,
    "currency": "USD"
   },
   {
    "sym": "SHEL",
    "name": "Shell",
    "group": "oil",
-   "price": 98.88,
-   "changePct": 0.08,
+   "price": 99.26,
+   "changePct": 0.47,
    "currency": "USD"
   },
   {
    "sym": "XOM",
    "name": "ExxonMobil",
    "group": "oil",
-   "price": 162.36,
-   "changePct": 0.34,
+   "price": 163.73,
+   "changePct": 1.19,
    "currency": "USD"
   },
   {
    "sym": "CVX",
    "name": "Chevron",
    "group": "oil",
-   "price": 213.97,
-   "changePct": 0.4,
+   "price": 215.87,
+   "changePct": 1.29,
    "currency": "USD"
   },
   {
    "sym": "TTE",
    "name": "TotalEnergies",
    "group": "oil",
-   "price": 84.94,
-   "changePct": 0.52,
+   "price": 84.97,
+   "changePct": 0.56,
    "currency": "USD"
   },
   {
    "sym": "BP",
    "name": "BP",
    "group": "oil",
-   "price": 44.22,
-   "changePct": 0.35,
+   "price": 44.43,
+   "changePct": 0.84,
    "currency": "USD"
   },
   {
    "sym": "EQNR",
    "name": "Equinor",
    "group": "oil",
-   "price": 39.41,
-   "changePct": 0.25,
+   "price": 39.66,
+   "changePct": 0.89,
    "currency": "USD"
   },
   {
@@ -77,64 +77,64 @@
    "sym": "SPCX",
    "name": "SpaceX",
    "group": "new",
-   "price": 149.61,
-   "changePct": -0.92,
+   "price": 152.34,
+   "changePct": 0.89,
    "currency": "USD"
   },
   {
    "sym": "TSLA",
    "name": "Tesla",
    "group": "new",
-   "price": 385.95,
-   "changePct": -0.41,
+   "price": 389.99,
+   "changePct": 0.63,
    "currency": "USD"
   },
   {
    "sym": "NEE",
    "name": "NextEra Energy",
    "group": "new",
-   "price": 82.06,
-   "changePct": -1.28,
+   "price": 82.25,
+   "changePct": -1.05,
    "currency": "USD"
   },
   {
    "sym": "FSLR",
    "name": "First Solar",
    "group": "new",
-   "price": 144.8,
-   "changePct": -1.19,
+   "price": 147.05,
+   "changePct": 0.35,
    "currency": "USD"
   },
   {
    "sym": "CCJ",
    "name": "Cameco (urânio)",
    "group": "new",
-   "price": 65.53,
-   "changePct": 0.08,
+   "price": 65.91,
+   "changePct": 0.66,
    "currency": "USD"
   },
   {
    "sym": "CEG",
    "name": "Constellation (nucl.)",
    "group": "new",
-   "price": 266.53,
-   "changePct": -1.65,
+   "price": 267.2,
+   "changePct": -1.4,
    "currency": "USD"
   },
   {
    "sym": "USDBRL=X",
    "name": "Dólar (USD/BRL)",
    "group": "fx",
-   "price": 5.72,
-   "changePct": 0.19,
+   "price": 5.71,
+   "changePct": 0,
    "currency": "BRL"
   },
   {
    "sym": "EURBRL=X",
    "name": "Euro (EUR/BRL)",
    "group": "fx",
-   "price": 6.04,
-   "changePct": -0.18,
+   "price": 6.02,
+   "changePct": -0.55,
    "currency": "BRL"
   }
  ]
