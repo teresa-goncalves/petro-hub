@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:55:44.881Z",
+ "updated": "2027-01-01T12:19:34.601Z",
  "quotes": [
   {
    "sym": "BZ=F",
@@ -125,8 +125,8 @@
    "sym": "USDBRL=X",
    "name": "Dólar (USD/BRL)",
    "group": "fx",
-   "price": 5.72,
-   "changePct": 0.19,
+   "price": 5.71,
+   "changePct": 0,
    "currency": "BRL"
   },
   {
